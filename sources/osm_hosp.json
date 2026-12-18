@@ -1,0 +1,3060 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-06-01T08:52:28Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368759084,
+  "lat": 37.4760801,
+  "lon": 126.7536964,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2024-03-30",
+    "healthcare": "hospital",
+    "name": "근로복지공단 인천병원",
+    "operator": "근로복지공단",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 368796097,
+  "lat": 37.4985581,
+  "lon": 126.7629914,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "170",
+    "addr:province": "경기도",
+    "addr:street": "조마루로",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "순천향대학교 부천병원",
+    "name:en": "Suncheonhyang University Bucheon Hospital",
+    "name:ko": "순천향대학교 부천병원",
+    "name:ko-Latn": "Suncheonhyangdaehakgyo Bucheonbyeongwon",
+    "phone": "+82 32 621 5114",
+    "website": "http://www.schmc.ac.kr/bucheon/kor/index.do"
+  }
+},
+{
+  "type": "node",
+  "id": 368796103,
+  "lat": 37.5052449,
+  "lon": 126.7516358,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "84",
+    "addr:province": "경기도",
+    "addr:street": "길주로",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서울여성병원 부천점",
+    "name:en": "Seoul Yeoseongbyeongwon",
+    "name:ko": "서울여성병원 부천점"
+  }
+},
+{
+  "type": "node",
+  "id": 368796110,
+  "lat": 37.5052505,
+  "lon": 126.7522884,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "예쁜세상성형외과",
+    "name:en": "Yebbeunsesang Plastic Surgery",
+    "name:ko": "예쁜세상성형외과",
+    "name:ko-Latn": "Yebbeunsesangseonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368796113,
+  "lat": 37.5032211,
+  "lon": 126.7785493,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "꾸러기병원",
+    "name:en": "Ggureogi Hospital",
+    "name:ko": "꾸러기병원",
+    "name:ko-Latn": "Ggureogibyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796117,
+  "lat": 37.5042730,
+  "lon": 126.7704370,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "여강재활병원",
+    "name:en": "Yeogangjaehwal Hospital",
+    "name:ko": "여강재활병원",
+    "name:ko-Latn": "Yeogangjaehwalbyeongwon",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 368796157,
+  "lat": 37.5052178,
+  "lon": 126.7524755,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "경희으뜸한의원",
+    "name:en": "Gyeonghuieuddeum Oriental Medicine Clinic",
+    "name:ko": "경희으뜸한의원",
+    "name:ko-Latn": "Gyeonghuieuddeumhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796161,
+  "lat": 37.4875015,
+  "lon": 126.7701818,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "푸른병원",
+    "name:en": "Pureun Hospital",
+    "name:ko": "푸른병원",
+    "name:ko-Latn": "Pureunbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796241,
+  "lat": 37.4845567,
+  "lon": 126.7643142,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "벨라산부인과의원",
+    "name:en": "Bella Obstetrics & Gynecology Clinic",
+    "name:ko": "벨라산부인과의원",
+    "name:ko-Latn": "Bellasanbuingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796253,
+  "lat": 37.4775160,
+  "lon": 126.7685010,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "가은병원",
+    "name:en": "Gaeun Hospital",
+    "name:ko": "가은병원",
+    "name:ko-Latn": "Gaeunbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796271,
+  "lat": 37.4984889,
+  "lon": 126.7768597,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "씨앤피차앤박피부과 부천점",
+    "name:en": "Ssiaenpichaaenbak Dermatologic Bucheonjeom",
+    "name:ko": "씨앤피차앤박피부과 부천점",
+    "name:ko-Latn": "Ssiaenpichaaenbakpibugwa Bucheonjeom"
+  }
+},
+{
+  "type": "node",
+  "id": 368796272,
+  "lat": 37.4893470,
+  "lon": 126.7831670,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "고려병원",
+    "name:en": "Goryeo Hospital",
+    "name:ko": "고려병원",
+    "name:ko-Latn": "Goryeobyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796293,
+  "lat": 37.4913663,
+  "lon": 126.7531260,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "윤인지심리발달센터",
+    "name:en": "Yuninjisimnibaldal Center",
+    "name:ko": "윤인지심리발달센터",
+    "name:ko-Latn": "Yuninjisimnibaldalsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368796334,
+  "lat": 37.5005280,
+  "lon": 126.7763988,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "피브로한의원 부천점",
+    "name:en": "Pibeurohanuiwon Bucheonjeom",
+    "name:ko": "피브로한의원 부천점",
+    "name:ko-Latn": "Pibeurohanuiwon Bucheonjeom"
+  }
+},
+{
+  "type": "node",
+  "id": 368796378,
+  "lat": 37.5045550,
+  "lon": 126.7681250,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중동언어심리연구소",
+    "name:en": "Jungdongeoneosimni Research Institute",
+    "name:ko": "중동언어심리연구소",
+    "name:ko-Latn": "Jungdongeoneosimniyeonguso"
+  }
+},
+{
+  "type": "node",
+  "id": 368796482,
+  "lat": 37.5172830,
+  "lon": 126.7719770,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "와이엠",
+    "name:en": "Waiem",
+    "name:ko": "와이엠",
+    "name:ko-Latn": "Waiem"
+  }
+},
+{
+  "type": "node",
+  "id": 368796502,
+  "lat": 37.5175046,
+  "lon": 126.7749126,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "연세기쁨정형외과",
+    "name:en": "Yeonsegibbeum Orthopedics Clinic",
+    "name:ko": "연세기쁨정형외과",
+    "name:ko-Latn": "Yeonsegibbeumjeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368796508,
+  "lat": 37.4948527,
+  "lon": 126.7765768,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중동메디칼의원",
+    "name:en": "Jungdongmedikal Clinic",
+    "name:ko": "중동메디칼의원",
+    "name:ko-Latn": "Jungdongmedikaluiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796550,
+  "lat": 37.5075196,
+  "lon": 126.7804465,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "강남한의원",
+    "name:en": "Gangnam Oriental Medicine Clinic",
+    "name:ko": "강남한의원",
+    "name:ko-Latn": "Gangnamhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796563,
+  "lat": 37.4930087,
+  "lon": 126.7641718,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "시민온누리약국"
+  }
+},
+{
+  "type": "node",
+  "id": 368796578,
+  "lat": 37.5079188,
+  "lon": 126.7853379,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천기병원",
+    "name:en": "Bucheongi Hospital",
+    "name:ko": "부천기병원",
+    "name:ko-Latn": "Bucheongibyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796585,
+  "lat": 37.5076350,
+  "lon": 126.7705897,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "연세참사랑의원",
+    "name:en": "Yeonsechamsarang Clinic",
+    "name:ko": "연세참사랑의원",
+    "name:ko-Latn": "Yeonsechamsaranguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796620,
+  "lat": 37.4659800,
+  "lon": 126.7989990,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "고려수재활병원",
+    "name:en": "Goryeosujaehwal Hospital",
+    "name:ko": "고려수재활병원",
+    "name:ko-Latn": "Goryeosujaehwalbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796641,
+  "lat": 37.5035931,
+  "lon": 126.7767016,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천항도외과",
+    "name:en": "Bucheonhangdo Surgery",
+    "name:ko": "부천항도외과",
+    "name:ko-Latn": "Bucheonhangdooegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368796663,
+  "lat": 37.4835910,
+  "lon": 126.7816880,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "상쾌한이비인후과의원",
+    "name:en": "Sangkwaehanibiinhugwa Clinic",
+    "name:ko": "상쾌한이비인후과의원",
+    "name:ko-Latn": "Sangkwaehanibiinhugwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796669,
+  "lat": 37.5004200,
+  "lon": 126.7553330,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "텐텐경희한의원 부천점",
+    "name:en": "Tentengyeonghuihanuiwon Bucheonjeom",
+    "name:ko": "텐텐경희한의원 부천점",
+    "name:ko-Latn": "Tentengyeonghuihanuiwon Bucheonjeom"
+  }
+},
+{
+  "type": "node",
+  "id": 368796680,
+  "lat": 37.5222990,
+  "lon": 126.8050450,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "세라요양병원",
+    "name:en": "Serayoyang Hospital",
+    "name:ko": "세라요양병원",
+    "name:ko-Latn": "Serayoyangbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796748,
+  "lat": 37.5282635,
+  "lon": 126.7964646,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "오정구",
+    "addr:housenumber": "172",
+    "addr:province": "경기도",
+    "addr:street": "성오로",
+    "addr:subdistrict": "오정동",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "오정보건소",
+    "name:en": "Ojeong Public Health Center",
+    "name:ko": "오정보건소",
+    "name:ko-Latn": "Ojeongbogeonso"
+  }
+},
+{
+  "type": "node",
+  "id": 368796750,
+  "lat": 37.4806050,
+  "lon": 126.7883630,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서민한의원",
+    "name:en": "Seomin Oriental Medicine Clinic",
+    "name:ko": "서민한의원",
+    "name:ko-Latn": "Seominhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796754,
+  "lat": 37.4912996,
+  "lon": 126.7531214,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "최병욱성형외과",
+    "name:en": "Choebyeonguk Plastic Surgery",
+    "name:ko": "최병욱성형외과",
+    "name:ko-Latn": "Choebyeongukseonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368796769,
+  "lat": 37.5034060,
+  "lon": 126.7772040,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "하이키즈 키성장센터",
+    "name:en": "Hai Kids Kiseongjang Center",
+    "name:ko": "하이키즈 키성장센터",
+    "name:ko-Latn": "Haikijeu Kiseongjangsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368796778,
+  "lat": 37.5051482,
+  "lon": 126.7638003,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "청심한의원",
+    "name:en": "Cheongsim Oriental Medicine Clinic",
+    "name:ko": "청심한의원",
+    "name:ko-Latn": "Cheongsimhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796788,
+  "lat": 37.4769655,
+  "lon": 126.8019669,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "세원 한의원",
+    "name:en": "Sewon Oriental Medicine Clinic",
+    "name:ko": "세원 한의원",
+    "name:ko-Latn": "Sewon Hanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796792,
+  "lat": 37.4697700,
+  "lon": 126.8093060,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중경한의원",
+    "name:en": "Junggyeong Oriental Medicine Clinic",
+    "name:ko": "중경한의원",
+    "name:ko-Latn": "Junggyeonghanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796794,
+  "lat": 37.5015360,
+  "lon": 126.7689550,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "나종한신경외과",
+    "name:en": "Najonghansingyeong Surgery",
+    "name:ko": "나종한신경외과",
+    "name:ko-Latn": "Najonghansingyeongoegwa",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 368796802,
+  "lat": 37.4854290,
+  "lon": 126.7616990,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "유상한의원",
+    "name:en": "Yusang Oriental Medicine Clinic",
+    "name:ko": "유상한의원",
+    "name:ko-Latn": "Yusanghanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796851,
+  "lat": 37.5045400,
+  "lon": 126.7684190,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "한솔아동발달센터",
+    "name:en": "Hansoradongbaldal Center",
+    "name:ko": "한솔아동발달센터",
+    "name:ko-Latn": "Hansoradongbaldalsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368796853,
+  "lat": 37.5051890,
+  "lon": 126.7638791,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서울신경정신과의원",
+    "name:en": "Seoul Neuropsychiatric Clinic",
+    "name:ko": "서울신경정신과의원",
+    "name:ko-Latn": "Seoulsingyeongjeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796858,
+  "lat": 37.5126990,
+  "lon": 126.7524480,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "장진석내과",
+    "name:en": "Jangjinseok Internal Medicine Clinic",
+    "name:ko": "장진석내과",
+    "name:ko-Latn": "Jangjinseongnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368796864,
+  "lat": 37.4882585,
+  "lon": 126.7638214,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박영규내과",
+    "name:en": "Bakyeonggyu Internal Medicine Clinic",
+    "name:ko": "박영규내과",
+    "name:ko-Latn": "Bakyeonggyunaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368796873,
+  "lat": 37.4886640,
+  "lon": 126.7634100,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "명진한의원",
+    "name:en": "Myeongjin Oriental Medicine Clinic",
+    "name:ko": "명진한의원",
+    "name:ko-Latn": "Myeongjinhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796901,
+  "lat": 37.5033490,
+  "lon": 126.7605210,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "프리모병원",
+    "name:en": "Peurimo Hospital",
+    "name:ko": "프리모병원",
+    "name:ko-Latn": "Peurimobyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796942,
+  "lat": 37.4848890,
+  "lon": 126.7878190,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "청청인재활병원",
+    "name:en": "Cheongcheonginjaehwal Hospital",
+    "name:ko": "청청인재활병원",
+    "name:ko-Latn": "Cheongcheonginjaehwalbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796958,
+  "lat": 37.4835798,
+  "lon": 126.7634915,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "열린한의원",
+    "name:en": "Yeollin Oriental Medicine Clinic",
+    "name:ko": "열린한의원",
+    "name:ko-Latn": "Yeollinhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796978,
+  "lat": 37.5033008,
+  "lon": 126.7781046,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중동연세병원",
+    "name:en": "Jungdongyeonse Hospital",
+    "name:ko": "중동연세병원",
+    "name:ko-Latn": "Jungdongyeonsebyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796983,
+  "lat": 37.5032773,
+  "lon": 126.7780947,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중동연새병원",
+    "name:en": "Jungdongyeonsae Hospital",
+    "name:ko": "중동연새병원",
+    "name:ko-Latn": "Jungdongyeonsaebyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368796988,
+  "lat": 37.4829426,
+  "lon": 126.7725114,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "기독제일병원",
+    "name:en": "Gidokjeil Hospital",
+    "name:ko": "기독제일병원",
+    "name:ko-Latn": "Gidokjeilbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797003,
+  "lat": 37.4836175,
+  "lon": 126.7943547,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "조선한의원",
+    "name:en": "Joseon Oriental Medicine Clinic",
+    "name:ko": "조선한의원",
+    "name:ko-Latn": "Joseonhanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797055,
+  "lat": 37.4892648,
+  "lon": 126.7805379,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "정신병원",
+    "name:en": "Jeongsin Hospital",
+    "name:ko": "정신병원",
+    "name:ko-Latn": "Jeongsinbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797059,
+  "lat": 37.4822853,
+  "lon": 126.7637130,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜병원",
+    "name:en": "Alkol Hospital",
+    "name:ko": "알콜병원",
+    "name:ko-Latn": "Alkolbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797065,
+  "lat": 37.4892583,
+  "lon": 126.7806649,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜병원",
+    "name:en": "Alkol Hospital",
+    "name:ko": "알콜병원",
+    "name:ko-Latn": "Alkolbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797085,
+  "lat": 37.4822401,
+  "lon": 126.7637191,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "글로리병원",
+    "name:en": "Geullori Hospital",
+    "name:ko": "글로리병원",
+    "name:ko-Latn": "Geulloribyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797113,
+  "lat": 37.4730220,
+  "lon": 126.7984825,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜정신병원",
+    "name:en": "Alkoljeongsin Hospital",
+    "name:ko": "알콜정신병원",
+    "name:ko-Latn": "Alkoljeongsinbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797120,
+  "lat": 37.4934855,
+  "lon": 126.7902909,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜정신전문병원",
+    "name:en": "Alkoljeongsinjeonmun Hospital",
+    "name:ko": "알콜정신전문병원",
+    "name:ko-Latn": "Alkoljeongsinjeonmunbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797131,
+  "lat": 37.4823176,
+  "lon": 126.7637109,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "인천참사랑병원",
+    "name:en": "Incheonchamsarang Hospital",
+    "name:ko": "인천참사랑병원",
+    "name:ko-Latn": "Incheonchamsarangbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797135,
+  "lat": 37.4893009,
+  "lon": 126.7806340,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "글로리병원",
+    "name:en": "Geullori Hospital",
+    "name:ko": "글로리병원",
+    "name:ko-Latn": "Geulloribyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797160,
+  "lat": 37.4831523,
+  "lon": 126.7720291,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "휴앤유재활병원",
+    "name:en": "Hyuaenyujaehwal Hospital",
+    "name:ko": "휴앤유재활병원",
+    "name:ko-Latn": "Hyuaenyujaehwalbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797162,
+  "lat": 37.5054693,
+  "lon": 126.7759701,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜정신전문병원",
+    "name:en": "Alkoljeongsinjeonmun Hospital",
+    "name:ko": "알콜정신전문병원",
+    "name:ko-Latn": "Alkoljeongsinjeonmunbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797189,
+  "lat": 37.5254470,
+  "lon": 126.8049957,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜정신전문병원",
+    "name:en": "Alkoljeongsinjeonmun Hospital",
+    "name:ko": "알콜정신전문병원",
+    "name:ko-Latn": "Alkoljeongsinjeonmunbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797190,
+  "lat": 37.5054917,
+  "lon": 126.7759733,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천중동알콜전문병원",
+    "name:en": "Bucheonjungdongalkoljeonmun Hospital",
+    "name:ko": "부천중동알콜전문병원",
+    "name:ko-Latn": "Bucheonjungdongalkoljeonmunbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797197,
+  "lat": 37.4896157,
+  "lon": 126.7743669,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "알콜및정신질환치료병원",
+    "name:en": "Alkolmiccheongsinjilhwanchiryo Hospital",
+    "name:ko": "알콜및정신질환치료병원",
+    "name:ko-Latn": "Alkolmiccheongsinjilhwanchiryobyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797264,
+  "lat": 37.5038147,
+  "lon": 126.7764281,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "아주편한통증의학과",
+    "name:en": "Ajupyeonhantongjeunguihakgwa",
+    "name:ko": "아주편한통증의학과",
+    "name:ko-Latn": "Ajupyeonhantongjeunguihakgwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368797285,
+  "lat": 37.4785200,
+  "lon": 126.7951130,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "심 피부 비뇨기과의원",
+    "name:en": "Sim Pibu Urology Clinic",
+    "name:ko": "심 피부 비뇨기과의원",
+    "name:ko-Latn": "Sim Pibu Binyogigwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797316,
+  "lat": 37.4939035,
+  "lon": 126.7670245,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "선내과의원",
+    "name:en": "Seon Internal Medicine Clinic",
+    "name:ko": "선내과의원",
+    "name:ko-Latn": "Seonnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797324,
+  "lat": 37.4835183,
+  "lon": 126.7792727,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "신애한방병원",
+    "name:en": "Sinae Oriental Medicine Hospital",
+    "name:ko": "신애한방병원",
+    "name:ko-Latn": "Sinaehanbangbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797330,
+  "lat": 37.4964430,
+  "lon": 126.7761476,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "그린한방병원",
+    "name:en": "Green Oriental Medicine Hospital",
+    "name:ko": "그린한방병원",
+    "name:ko-Latn": "Geurinhanbangbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797351,
+  "lat": 37.4846840,
+  "lon": 126.7819190,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "솔성형외과",
+    "name:en": "Sol Plastic Surgery",
+    "name:ko": "솔성형외과",
+    "name:ko-Latn": "Solseonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368797357,
+  "lat": 37.4947480,
+  "lon": 126.7923300,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "성모의원",
+    "name:en": "Seongmo Clinic",
+    "name:ko": "성모의원",
+    "name:ko-Latn": "Seongmouiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797410,
+  "lat": 37.4804470,
+  "lon": 126.8002950,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "소사구보건소",
+    "name:en": "Sosagu Public Health Center",
+    "name:ko": "소사구보건소",
+    "name:ko-Latn": "Sosagubogeonso"
+  }
+},
+{
+  "type": "node",
+  "id": 368797438,
+  "lat": 37.4956970,
+  "lon": 126.7741850,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "비손카이로프랙틱",
+    "name:en": "Bisonkairopeuraektik",
+    "name:ko": "비손카이로프랙틱",
+    "name:ko-Latn": "Bisonkairopeuraektik"
+  }
+},
+{
+  "type": "node",
+  "id": 368797447,
+  "lat": 37.5039900,
+  "lon": 126.7727270,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "삼화한의원",
+    "name:en": "Samhwa Oriental Medicine Clinic",
+    "name:ko": "삼화한의원",
+    "name:ko-Latn": "Samhwahanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797454,
+  "lat": 37.4788790,
+  "lon": 126.7940440,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "소사서울의원",
+    "name:en": "Sosa Seoul Clinic",
+    "name:ko": "소사서울의원",
+    "name:ko-Latn": "Sosaseouluiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797483,
+  "lat": 37.4849050,
+  "lon": 126.7615150,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "고려한의원",
+    "name:en": "Goryeo Oriental Medicine Clinic",
+    "name:ko": "고려한의원",
+    "name:ko-Latn": "Goryeohanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368797631,
+  "lat": 37.5074121,
+  "lon": 126.7528955,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "113 승재프라자",
+    "addr:province": "경기도",
+    "addr:street": "상동로",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "에이치에스가이던스",
+    "name:en": "Eichieseugaideonseu",
+    "name:ko": "에이치에스가이던스",
+    "name:ko-Latn": "Eichieseugaideonseu"
+  }
+},
+{
+  "type": "node",
+  "id": 368797644,
+  "lat": 37.5270200,
+  "lon": 126.8165900,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "SKINEPISODE",
+    "name:en": "SKINEPISODE",
+    "name:ko": "SKINEPISODE",
+    "name:ko-Latn": "SKINEPISODE"
+  }
+},
+{
+  "type": "node",
+  "id": 368797673,
+  "lat": 37.4834040,
+  "lon": 126.7618680,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "허브다이어트송내점",
+    "name:en": "Herb Daieoteusongnaejeom",
+    "name:ko": "허브다이어트송내점",
+    "name:ko-Latn": "Heobeudaieoteusongnaejeom"
+  }
+},
+{
+  "type": "node",
+  "id": 368797738,
+  "lat": 37.4809860,
+  "lon": 126.7885940,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "사회복지법인백십자사",
+    "name:en": "Social Welfare Beopinbaeksipjasa",
+    "name:ko": "사회복지법인백십자사",
+    "name:ko-Latn": "Sahoebokjibeopinbaeksipjasa"
+  }
+},
+{
+  "type": "node",
+  "id": 368798252,
+  "lat": 37.5042471,
+  "lon": 126.7634406,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housename": "이마트중동점",
+    "addr:housenumber": "188",
+    "addr:province": "경기도",
+    "addr:street": "석천로",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "스마일디자인치과",
+    "name:en": "Smile Design Dental Clinic",
+    "name:ko": "스마일디자인치과",
+    "name:ko-Latn": "Seumaildijainchigwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368798573,
+  "lat": 37.5027415,
+  "lon": 126.7742432,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "함소아한의원",
+    "name:en": "Hamsoa Oriental Medicine Clinic",
+    "name:ko": "함소아한의원",
+    "name:ko-Latn": "Hamsoahanuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798697,
+  "lat": 37.5051280,
+  "lon": 126.7799130,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "강남요양병원",
+    "name:en": "Gangnamyoyang Hospital",
+    "name:ko": "강남요양병원",
+    "name:ko-Latn": "Gangnamyoyangbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798735,
+  "lat": 37.4792916,
+  "lon": 126.7660458,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "성모의원",
+    "name:en": "Seongmo Clinic",
+    "name:ko": "성모의원",
+    "name:ko-Latn": "Seongmouiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798743,
+  "lat": 37.4940221,
+  "lon": 126.7477480,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "두윤가정의원",
+    "name:en": "Duyungajeong Clinic",
+    "name:ko": "두윤가정의원",
+    "name:ko-Latn": "Duyungajeonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798747,
+  "lat": 37.4912690,
+  "lon": 126.7738730,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "마학기가정의학과의원",
+    "name:en": "Mahakgigajeonguihakgwa Clinic",
+    "name:ko": "마학기가정의학과의원",
+    "name:ko-Latn": "Mahakgigajeonguihakgwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798755,
+  "lat": 37.4770096,
+  "lon": 126.8019530,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "정다운가정의원",
+    "name:en": "Jeongdaungajeong Clinic",
+    "name:ko": "정다운가정의원",
+    "name:ko-Latn": "Jeongdaungajeonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798779,
+  "lat": 37.5168901,
+  "lon": 126.7695238,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "행복한가정의원",
+    "name:en": "Haengbokhangajeong Clinic",
+    "name:ko": "행복한가정의원",
+    "name:ko-Latn": "Haengbokhangajeonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798790,
+  "lat": 37.4861617,
+  "lon": 126.7834869,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "유가정의학과",
+    "name:en": "Yugajeonguihakgwa",
+    "name:ko": "유가정의학과",
+    "name:ko-Latn": "Yugajeonguihakgwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368798900,
+  "lat": 37.4924657,
+  "lon": 126.7816518,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "윤내과",
+    "name:en": "Yun Internal Medicine Clinic",
+    "name:ko": "윤내과",
+    "name:ko-Latn": "Yunnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368798912,
+  "lat": 37.4928069,
+  "lon": 126.7906796,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "보람내과",
+    "name:en": "Boram Internal Medicine Clinic",
+    "name:ko": "보람내과",
+    "name:ko-Latn": "Boramnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368798919,
+  "lat": 37.5026851,
+  "lon": 126.7741700,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박인수내과의원",
+    "name:en": "Bakinsu Internal Medicine Clinic",
+    "name:ko": "박인수내과의원",
+    "name:ko-Latn": "Bakinsunaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798931,
+  "lat": 37.4955571,
+  "lon": 126.7910004,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "신경철내과",
+    "name:en": "Singyeongcheol Internal Medicine Clinic",
+    "name:ko": "신경철내과",
+    "name:ko-Latn": "Singyeongcheollaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368798942,
+  "lat": 37.5197900,
+  "lon": 126.7984440,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "구광내과의원",
+    "name:en": "Gugwang Internal Medicine Clinic",
+    "name:ko": "구광내과의원",
+    "name:ko-Latn": "Gugwangnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798956,
+  "lat": 37.4783389,
+  "lon": 126.7950557,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "새부천내과의원",
+    "name:en": "Saebucheon Internal Medicine Clinic",
+    "name:ko": "새부천내과의원",
+    "name:ko-Latn": "Saebucheonnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368798967,
+  "lat": 37.4966729,
+  "lon": 126.7617180,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "106",
+    "addr:province": "경기도",
+    "addr:street": "석천로",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "정내과의원",
+    "name:en": "Jeong Internal Medicine Clinic",
+    "name:ko": "정내과의원",
+    "name:ko-Latn": "Jeongnaegwauiwon",
+    "phone": "+82 32 665 7582",
+    "website": "http://www.medicalpower.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368799001,
+  "lat": 37.5052553,
+  "lon": 126.7523475,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "우제영내과의원",
+    "name:en": "Ujeyeong Internal Medicine Clinic",
+    "name:ko": "우제영내과의원",
+    "name:ko-Latn": "Ujeyeongnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799003,
+  "lat": 37.5163654,
+  "lon": 126.7703544,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "정내과",
+    "name:en": "Jeong Internal Medicine Clinic",
+    "name:ko": "정내과",
+    "name:ko-Latn": "Jeongnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799015,
+  "lat": 37.5076738,
+  "lon": 126.7853708,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "한라성심의원",
+    "name:en": "Hallaseongsim Clinic",
+    "name:ko": "한라성심의원",
+    "name:ko-Latn": "Hallaseongsimuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799023,
+  "lat": 37.4913663,
+  "lon": 126.7533031,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "100",
+    "addr:province": "경기도",
+    "addr:street": "상일로",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "연세봄 내과소아청소년과",
+    "name:ko": "연세봄 내과소아청소년과",
+    "phone": "+82 32 325 5200",
+    "website": "http://ysbom.co.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368799035,
+  "lat": 37.5200480,
+  "lon": 126.7718640,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박상석내과의원",
+    "name:en": "Baksangseok Internal Medicine Clinic",
+    "name:ko": "박상석내과의원",
+    "name:ko-Latn": "Baksangseongnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799036,
+  "lat": 37.5007766,
+  "lon": 126.7742382,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천내과",
+    "name:en": "Bucheon Internal Medicine Clinic",
+    "name:ko": "부천내과",
+    "name:ko-Latn": "Bucheonnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799069,
+  "lat": 37.4698116,
+  "lon": 126.8093060,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "선린내과",
+    "name:en": "Seollin Internal Medicine Clinic",
+    "name:ko": "선린내과",
+    "name:ko-Latn": "Seollinnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799092,
+  "lat": 37.5046006,
+  "lon": 126.7688896,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "성가내과의원",
+    "name:en": "Seongga Internal Medicine Clinic",
+    "name:ko": "성가내과의원",
+    "name:ko-Latn": "Seongganaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799094,
+  "lat": 37.5043980,
+  "lon": 126.7694839,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박지원내과",
+    "name:en": "Bakjiwon Internal Medicine Clinic",
+    "name:ko": "박지원내과",
+    "name:ko-Latn": "Bakjiwonnaegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799151,
+  "lat": 37.4774595,
+  "lon": 126.7751151,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "누가의원",
+    "name:en": "Nuga Clinic",
+    "name:ko": "누가의원",
+    "name:ko-Latn": "Nugauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799170,
+  "lat": 37.4837418,
+  "lon": 126.7942739,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "강요한외과의원",
+    "name:en": "Gangyohanoegwa Clinic",
+    "name:ko": "강요한외과의원",
+    "name:ko-Latn": "Gangyohanoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799192,
+  "lat": 37.4859932,
+  "lon": 126.7834635,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천연세안과",
+    "name:en": "Bucheonyeonse Eye Clinic",
+    "name:ko": "부천연세안과",
+    "name:ko-Latn": "Bucheonyeonseangwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799200,
+  "lat": 37.4861266,
+  "lon": 126.7834056,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "연세안과",
+    "name:en": "Yeonse Eye Clinic",
+    "name:ko": "연세안과",
+    "name:ko-Latn": "Yeonseangwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799271,
+  "lat": 37.4832408,
+  "lon": 126.7783764,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "필통증의학과의원",
+    "name:en": "Piltongjeunguihakgwa Clinic",
+    "name:ko": "필통증의학과의원",
+    "name:ko-Latn": "Piltongjeunguihakgwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799283,
+  "lat": 37.5027577,
+  "lon": 126.7741782,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "나노메디에스테틱",
+    "name:en": "Nanomedieseutetik",
+    "name:ko": "나노메디에스테틱",
+    "name:ko-Latn": "Nanomedieseutetik"
+  }
+},
+{
+  "type": "node",
+  "id": 368799317,
+  "lat": 37.5043710,
+  "lon": 126.7689396,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "제이제이피부과",
+    "name:en": "Jeijei Dermatologic Clinic",
+    "name:ko": "제이제이피부과",
+    "name:ko-Latn": "Jeijeipibugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799331,
+  "lat": 37.4881757,
+  "lon": 126.7649681,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김기찬피부비뇨기과",
+    "name:en": "Gimgichanpibu Urology",
+    "name:ko": "김기찬피부비뇨기과",
+    "name:ko-Latn": "Gimgichanpibubinyogigwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799339,
+  "lat": 37.5236283,
+  "lon": 126.8050777,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "희경산부인과",
+    "name:en": "Huigyeong Obstetrics & Gynecology Clinic",
+    "name:ko": "희경산부인과",
+    "name:ko-Latn": "Huigyeongsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799385,
+  "lat": 37.4742162,
+  "lon": 126.7957162,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "우성산부인과의원",
+    "name:en": "Useong Obstetrics & Gynecology Clinic",
+    "name:ko": "우성산부인과의원",
+    "name:ko-Latn": "Useongsanbuingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799395,
+  "lat": 37.5055650,
+  "lon": 126.7803700,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박정대산부인과",
+    "name:en": "Bakjeongdae Obstetrics & Gynecology Clinic",
+    "name:ko": "박정대산부인과",
+    "name:ko-Latn": "Bakjeongdaesanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799398,
+  "lat": 37.4824563,
+  "lon": 126.7637089,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "광장수진산부인과",
+    "name:en": "Plaza Sujin Obstetrics & Gynecology Clinic",
+    "name:ko": "광장수진산부인과",
+    "name:ko-Latn": "Gwangjangsujinsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799404,
+  "lat": 37.4875962,
+  "lon": 126.7697596,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천산부인",
+    "name:en": "Bucheonsanbuin",
+    "name:ko": "부천산부인",
+    "name:ko-Latn": "Bucheonsanbuin"
+  }
+},
+{
+  "type": "node",
+  "id": 368799406,
+  "lat": 37.5254970,
+  "lon": 126.8049490,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중앙산부인과",
+    "name:en": "Jungang Obstetrics & Gynecology Clinic",
+    "name:ko": "중앙산부인과",
+    "name:ko-Latn": "Jungangsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799433,
+  "lat": 37.5071760,
+  "lon": 126.7800705,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "우정의원",
+    "name:en": "Ujeong Clinic",
+    "name:ko": "우정의원",
+    "name:ko-Latn": "Ujeonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799442,
+  "lat": 37.4825360,
+  "lon": 126.7819177,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천방사선과의원",
+    "name:en": "Bucheonbangsaseongwa Clinic",
+    "name:ko": "부천방사선과의원",
+    "name:ko-Latn": "Bucheonbangsaseongwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799454,
+  "lat": 37.4913110,
+  "lon": 126.7524545,
+  "tags": {
+    "amenity": "hospital",
+    "check_date": "2024-08-11",
+    "healthcare": "hospital",
+    "name": "부경이비인후과",
+    "name:en": "Bugyeong Ear, Nose, & Throat Clinic",
+    "name:ko": "부경이비인후과",
+    "name:ko-Latn": "Bugyeongibiinhugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799483,
+  "lat": 37.4843066,
+  "lon": 126.7642333,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천이비인후과의원",
+    "name:en": "Bucheonibiinhugwa Clinic",
+    "name:ko": "부천이비인후과의원",
+    "name:ko-Latn": "Bucheonibiinhugwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799493,
+  "lat": 37.4861682,
+  "lon": 126.7834111,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중앙이비인후과",
+    "name:en": "Jungang Ear, Nose, & Throat Clinic",
+    "name:ko": "중앙이비인후과",
+    "name:ko-Latn": "Jungangibiinhugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799511,
+  "lat": 37.4892144,
+  "lon": 126.7805705,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "나이비인후과",
+    "name:en": "Na Ear, Nose, & Throat Clinic",
+    "name:ko": "나이비인후과",
+    "name:ko-Latn": "Naibiinhugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799529,
+  "lat": 37.5043902,
+  "lon": 126.7688123,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "굿모닝이비인후과의원",
+    "name:en": "Good Morning Ibiinhugwa Clinic",
+    "name:ko": "굿모닝이비인후과의원",
+    "name:ko-Latn": "Gutmoningibiinhugwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799538,
+  "lat": 37.5003079,
+  "lon": 126.7764703,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "참이비인후과의원",
+    "name:en": "Chamibiinhugwa Clinic",
+    "name:ko": "참이비인후과의원",
+    "name:ko-Latn": "Chamibiinhugwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799611,
+  "lat": 37.5044167,
+  "lon": 126.7689108,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "현소아과",
+    "name:en": "Hyeonsoagwa",
+    "name:ko": "현소아과",
+    "name:ko-Latn": "Hyeonsoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799623,
+  "lat": 37.4928991,
+  "lon": 126.7911405,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "우리들소아과",
+    "name:en": "Urideulsoagwa",
+    "name:ko": "우리들소아과",
+    "name:ko-Latn": "Urideulsoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799637,
+  "lat": 37.4824273,
+  "lon": 126.7637109,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김종찬소아과",
+    "name:en": "Gimjongchansoagwa",
+    "name:ko": "김종찬소아과",
+    "name:ko-Latn": "Gimjongchansoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799644,
+  "lat": 37.4913744,
+  "lon": 126.7528051,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "이현주소아과",
+    "name:en": "Ihyeonjusoagwa",
+    "name:ko": "이현주소아과",
+    "name:ko-Latn": "Ihyeonjusoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799671,
+  "lat": 37.5008250,
+  "lon": 126.7742260,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천소아과의원",
+    "name:en": "Bucheonsoagwa Clinic",
+    "name:ko": "부천소아과의원",
+    "name:ko-Latn": "Bucheonsoagwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799684,
+  "lat": 37.5253989,
+  "lon": 126.8050097,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "정수암소아과",
+    "name:en": "Jeongsuamsoagwa",
+    "name:ko": "정수암소아과",
+    "name:ko-Latn": "Jeongsuamsoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799692,
+  "lat": 37.5005953,
+  "lon": 126.7535048,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "조소아과의원",
+    "name:en": "Josoagwa Clinic",
+    "name:ko": "조소아과의원",
+    "name:ko-Latn": "Josoagwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799707,
+  "lat": 37.4753754,
+  "lon": 126.7951527,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박인승소아과의원",
+    "name:en": "Bakinseungsoagwa Clinic",
+    "name:ko": "박인승소아과의원",
+    "name:ko-Latn": "Bakinseungsoagwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799741,
+  "lat": 37.4866953,
+  "lon": 126.7783121,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천척추교정원",
+    "name:en": "Bucheoncheokchugyojeongwon",
+    "name:ko": "부천척추교정원",
+    "name:ko-Latn": "Bucheoncheokchugyojeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799744,
+  "lat": 37.4896699,
+  "lon": 126.7743669,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김제헌신경정신과",
+    "name:en": "Gimjeheon Neuropsychiatric Clinic",
+    "name:ko": "김제헌신경정신과",
+    "name:ko-Latn": "Gimjeheonsingyeongjeongsingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799764,
+  "lat": 37.4892932,
+  "lon": 126.7806698,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "신경정신과의원",
+    "name:en": "Neuropsychiatric Clinic",
+    "name:ko": "신경정신과의원",
+    "name:ko-Latn": "Singyeongjeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799773,
+  "lat": 37.5016320,
+  "lon": 126.7686930,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "희망신경정신과의원",
+    "name:en": "Huimang Neuropsychiatric Clinic",
+    "name:ko": "희망신경정신과의원",
+    "name:ko-Latn": "Huimangsingyeongjeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799797,
+  "lat": 37.5226510,
+  "lon": 126.8050590,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "아름신경정신과",
+    "name:en": "Areum Neuropsychiatric Clinic",
+    "name:ko": "아름신경정신과",
+    "name:ko-Latn": "Areumsingyeongjeongsingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799798,
+  "lat": 37.5033490,
+  "lon": 126.7606685,
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "39",
+    "addr:province": "경기도",
+    "addr:street": "석천로177번길",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "진병원",
+    "name:en": "Jin Hospital",
+    "name:ko": "진병원",
+    "name:ko-Latn": "Jinbyeongwon",
+    "name_1": "부천진병원"
+  }
+},
+{
+  "type": "node",
+  "id": 368799804,
+  "lat": 37.4825353,
+  "lon": 126.7637069,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "희망신경정신과의원",
+    "name:en": "Huimang Neuropsychiatric Clinic",
+    "name:ko": "희망신경정신과의원",
+    "name:ko-Latn": "Huimangsingyeongjeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799840,
+  "lat": 37.4938010,
+  "lon": 126.7913536,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "강남성모정형외과",
+    "name:en": "Gangnamseongmo Orthopedics Clinic",
+    "name:ko": "강남성모정형외과",
+    "name:ko-Latn": "Gangnamseongmojeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799853,
+  "lat": 37.5297440,
+  "lon": 126.7866410,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "오정정형외과의원",
+    "name:en": "Ojeongjeonghyeongoegwa Clinic",
+    "name:ko": "오정정형외과의원",
+    "name:ko-Latn": "Ojeongjeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799913,
+  "lat": 37.4839451,
+  "lon": 126.7626507,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "연세정형외과",
+    "name:en": "Yeonse Orthopedics Clinic",
+    "name:ko": "연세정형외과",
+    "name:ko-Latn": "Yeonsejeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799918,
+  "lat": 37.4834680,
+  "lon": 126.7628280,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "한양정형외과",
+    "name:en": "Hanyang Orthopedics Clinic",
+    "name:ko": "한양정형외과",
+    "name:ko-Latn": "Hanyangjeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799945,
+  "lat": 37.5054807,
+  "lon": 126.7759743,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중동정형외과",
+    "name:en": "Jungdong Orthopedics Clinic",
+    "name:ko": "중동정형외과",
+    "name:ko-Latn": "Jungdongjeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799954,
+  "lat": 37.4837603,
+  "lon": 126.7778511,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "바른성모정형외과",
+    "name:en": "Bareunseongmo Orthopedics Clinic",
+    "name:ko": "바른성모정형외과",
+    "name:ko-Latn": "Bareunseongmojeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368799967,
+  "lat": 37.5038182,
+  "lon": 126.7764191,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "웰스피부과의원",
+    "name:en": "Welseu Dermatologic Clinic",
+    "name:ko": "웰스피부과의원",
+    "name:ko-Latn": "Welseupibugwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799974,
+  "lat": 37.4924685,
+  "lon": 126.7816518,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박비뇨기과의원",
+    "name:en": "Bak Urology Clinic",
+    "name:ko": "박비뇨기과의원",
+    "name:ko-Latn": "Bakbinyogigwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799981,
+  "lat": 37.4913328,
+  "lon": 126.7846327,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천신경내과의원",
+    "name:en": "Bucheonsingyeong Internal Medicine Clinic",
+    "name:ko": "부천신경내과의원",
+    "name:ko-Latn": "Bucheonsingyeongnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368799996,
+  "lat": 37.4838220,
+  "lon": 126.7691100,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "새연세의원",
+    "name:en": "Saeyeonse Clinic",
+    "name:ko": "새연세의원",
+    "name:ko-Latn": "Saeyeonseuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800002,
+  "lat": 37.4892596,
+  "lon": 126.7806242,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천한병원",
+    "name:en": "Bucheonhan Hospital",
+    "name:ko": "부천한병원",
+    "name:ko-Latn": "Bucheonhanbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800036,
+  "lat": 37.4931750,
+  "lon": 126.7912461,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "원미열린의원",
+    "name:en": "Wonmiyeollin Clinic",
+    "name:ko": "원미열린의원",
+    "name:ko-Latn": "Wonmiyeollinuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800044,
+  "lat": 37.5199677,
+  "lon": 126.7844960,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서울가정의원",
+    "name:en": "Seoul Gajeong Clinic",
+    "name:ko": "서울가정의원",
+    "name:ko-Latn": "Seoulgajeonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800066,
+  "lat": 37.5043692,
+  "lon": 126.7762763,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "임이비인후과",
+    "name:en": "Im Ear, Nose, & Throat Clinic",
+    "name:ko": "임이비인후과",
+    "name:ko-Latn": "Imibiinhugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800068,
+  "lat": 37.5023183,
+  "lon": 126.7629616,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "(재단)대성재단 (Daeseongjaedan)",
+    "name:en": "Daeseongjaedan",
+    "name:ko": "(재단)대성재단",
+    "name:ko-Latn": "( Jaedan ) Daeseongjaedan"
+  }
+},
+{
+  "type": "node",
+  "id": 368800097,
+  "lat": 37.4935137,
+  "lon": 126.7902158,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천한병원",
+    "name:en": "Bucheonhan Hospital",
+    "name:ko": "부천한병원",
+    "name:ko-Latn": "Bucheonhanbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800109,
+  "lat": 37.5200223,
+  "lon": 126.7922455,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "현대의원",
+    "name:en": "Hyeondae Clinic",
+    "name:ko": "현대의원",
+    "name:ko-Latn": "Hyeondaeuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800127,
+  "lat": 37.4892299,
+  "lon": 126.7805200,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "희망정신과의원",
+    "name:en": "Huimang Psychiatric Clinic",
+    "name:ko": "희망정신과의원",
+    "name:ko-Latn": "Huimangjeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800138,
+  "lat": 37.4742719,
+  "lon": 126.7957098,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "한앤김내과의원",
+    "name:en": "Hanaengim Internal Medicine Clinic",
+    "name:ko": "한앤김내과의원",
+    "name:ko-Latn": "Hanaengimnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800144,
+  "lat": 37.4892157,
+  "lon": 126.7806112,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "벨라산부인과",
+    "name:en": "Bella Obstetrics & Gynecology Clinic",
+    "name:ko": "벨라산부인과",
+    "name:ko-Latn": "Bellasanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800154,
+  "lat": 37.4908068,
+  "lon": 126.7773631,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "삼성정형외과",
+    "name:en": "Samseong Orthopedics Clinic",
+    "name:ko": "삼성정형외과",
+    "name:ko-Latn": "Samseongjeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800159,
+  "lat": 37.4837290,
+  "lon": 126.7662390,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "성심정형외과",
+    "name:en": "Seongsim Orthopedics Clinic",
+    "name:ko": "성심정형외과",
+    "name:ko-Latn": "Seongsimjeonghyeongoegwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800173,
+  "lat": 37.4753299,
+  "lon": 126.7951896,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김기숙의원",
+    "name:en": "Gimgisuk Clinic",
+    "name:ko": "김기숙의원",
+    "name:ko-Latn": "Gimgisukuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800185,
+  "lat": 37.5161981,
+  "lon": 126.7699315,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "무지개소아과",
+    "name:en": "Mujigaesoagwa",
+    "name:ko": "무지개소아과",
+    "name:ko-Latn": "Mujigaesoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800195,
+  "lat": 37.4823853,
+  "lon": 126.7637109,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "희망정신과의원",
+    "name:en": "Huimang Psychiatric Clinic",
+    "name:ko": "희망정신과의원",
+    "name:ko-Latn": "Huimangjeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800204,
+  "lat": 37.5016087,
+  "lon": 126.7759330,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김해열정신과의원",
+    "name:en": "Gimhaeyeol Psychiatric Clinic",
+    "name:ko": "김해열정신과의원",
+    "name:ko-Latn": "Gimhaeyeoljeongsingwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800231,
+  "lat": 37.5044720,
+  "lon": 126.7689078,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "송정형외과의원",
+    "name:en": "Songjeonghyeongoegwa Clinic",
+    "name:ko": "송정형외과의원",
+    "name:ko-Latn": "Songjeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800233,
+  "lat": 37.4750492,
+  "lon": 126.7957224,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "윤신경과의원",
+    "name:en": "Yunsingyeonggwa Clinic",
+    "name:ko": "윤신경과의원",
+    "name:ko-Latn": "Yunsingyeonggwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800263,
+  "lat": 37.4892157,
+  "lon": 126.7806633,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "(의료법인)경훈의료재단",
+    "name:en": "( Uiryobeopin ) Gyeonghunuiryojaedan",
+    "name:ko": "(의료법인)경훈의료재단",
+    "name:ko-Latn": "( Uiryobeopin ) Gyeonghunuiryojaedan"
+  }
+},
+{
+  "type": "node",
+  "id": 368800270,
+  "lat": 37.5002851,
+  "lon": 126.7750929,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "조원이비인후과",
+    "name:en": "Jowon Ear, Nose, & Throat Clinic",
+    "name:ko": "조원이비인후과",
+    "name:ko-Latn": "Jowonibiinhugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800296,
+  "lat": 37.4881820,
+  "lon": 126.7646500,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "조경숙이비인후과",
+    "name:en": "Jogyeongsuk Ear, Nose, & Throat Clinic",
+    "name:ko": "조경숙이비인후과",
+    "name:ko-Latn": "Jogyeongsukibiinhugwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800305,
+  "lat": 37.5254248,
+  "lon": 126.8050798,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "(의료법인)경훈의료재단",
+    "name:en": "( Uiryobeopin ) Gyeonghunuiryojaedan",
+    "name:ko": "(의료법인)경훈의료재단",
+    "name:ko-Latn": "( Uiryobeopin ) Gyeonghunuiryojaedan"
+  }
+},
+{
+  "type": "node",
+  "id": 368800337,
+  "lat": 37.4912095,
+  "lon": 126.7531214,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서울삼성정형외과의원",
+    "name:en": "Seoul Samseongjeonghyeongoegwa Clinic",
+    "name:ko": "서울삼성정형외과의원",
+    "name:ko-Latn": "Seoulsamseongjeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800344,
+  "lat": 37.4824950,
+  "lon": 126.7637150,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천한병원",
+    "name:en": "Bucheonhan Hospital",
+    "name:ko": "부천한병원",
+    "name:ko-Latn": "Bucheonhanbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800352,
+  "lat": 37.4783860,
+  "lon": 126.7951357,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "소사양지정형외과의원",
+    "name:en": "Sosayangjijeonghyeongoegwa Clinic",
+    "name:ko": "소사양지정형외과의원",
+    "name:ko-Latn": "Sosayangjijeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800363,
+  "lat": 37.5202782,
+  "lon": 126.7934005,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "도당삼성의원",
+    "name:en": "Dodangsamseong Clinic",
+    "name:ko": "도당삼성의원",
+    "name:ko-Latn": "Dodangsamseonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800381,
+  "lat": 37.5044431,
+  "lon": 126.7690108,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "경인진단방사선과의원",
+    "name:en": "Gyeonginjindanbangsaseongwa Clinic",
+    "name:ko": "경인진단방사선과의원",
+    "name:ko-Latn": "Gyeonginjindanbangsaseongwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800388,
+  "lat": 37.5043734,
+  "lon": 126.7688653,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천세브란스안과의원",
+    "name:en": "Bucheonsebeuranseu Eye Clinic",
+    "name:ko": "부천세브란스안과의원",
+    "name:ko-Latn": "Bucheonsebeuranseuangwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800395,
+  "lat": 37.4920706,
+  "lon": 126.7847280,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "타임의원",
+    "name:en": "Time Clinic",
+    "name:ko": "타임의원",
+    "name:ko-Latn": "Taimuiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800422,
+  "lat": 37.5038288,
+  "lon": 126.7764258,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "중앙방사선과",
+    "name:en": "Jungangbangsaseongwa",
+    "name:ko": "중앙방사선과",
+    "name:ko-Latn": "Jungangbangsaseongwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800433,
+  "lat": 37.4823514,
+  "lon": 126.7637130,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서연성형외과의원",
+    "name:en": "Seoyeon Plastic Surgery Clinic",
+    "name:ko": "서연성형외과의원",
+    "name:ko-Latn": "Seoyeonseonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800443,
+  "lat": 37.5026980,
+  "lon": 126.7741050,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "수와미여성의원",
+    "name:en": "Suwamiyeoseong Clinic",
+    "name:ko": "수와미여성의원",
+    "name:ko-Latn": "Suwamiyeoseonguiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800452,
+  "lat": 37.4896984,
+  "lon": 126.7744450,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "한미산부인과",
+    "name:en": "Hanmi Obstetrics & Gynecology Clinic",
+    "name:ko": "한미산부인과",
+    "name:ko-Latn": "Hanmisanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800463,
+  "lat": 37.5239030,
+  "lon": 126.8050760,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "이홍철산부인과",
+    "name:en": "Ihongcheol Obstetrics & Gynecology Clinic",
+    "name:ko": "이홍철산부인과",
+    "name:ko-Latn": "Ihongcheolsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800474,
+  "lat": 37.5236690,
+  "lon": 126.8050800,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "연세피부비뇨기과",
+    "name:en": "Yeonsepibu Urology",
+    "name:ko": "연세피부비뇨기과",
+    "name:ko-Latn": "Yeonsepibubinyogigwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800485,
+  "lat": 37.4698531,
+  "lon": 126.8093106,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "선민산부인과",
+    "name:en": "Seonmin Obstetrics & Gynecology Clinic",
+    "name:ko": "선민산부인과",
+    "name:ko-Latn": "Seonminsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800525,
+  "lat": 37.4893035,
+  "lon": 126.7805981,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "이향숙산부인과",
+    "name:en": "Ihyangsuk Obstetrics & Gynecology Clinic",
+    "name:ko": "이향숙산부인과",
+    "name:ko-Latn": "Ihyangsuksanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800526,
+  "lat": 37.4871762,
+  "lon": 126.7836724,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김산부인과",
+    "name:en": "Gim Obstetrics & Gynecology Clinic",
+    "name:ko": "김산부인과",
+    "name:ko-Latn": "Gimsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800535,
+  "lat": 37.5225881,
+  "lon": 126.8050357,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "서울산부인과",
+    "name:en": "Seoul Obstetrics & Gynecology Clinic",
+    "name:ko": "서울산부인과",
+    "name:ko-Latn": "Seoulsanbuingwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800551,
+  "lat": 37.4924712,
+  "lon": 126.7816738,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "박피부비뇨기과",
+    "name:en": "Bakpibu Urology",
+    "name:ko": "박피부비뇨기과",
+    "name:ko-Latn": "Bakpibubinyogigwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800555,
+  "lat": 37.4835772,
+  "lon": 126.7634751,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김현석내과의원",
+    "name:en": "Gimhyeonseok Internal Medicine Clinic",
+    "name:ko": "김현석내과의원",
+    "name:ko-Latn": "Gimhyeonseongnaegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800574,
+  "lat": 37.5177695,
+  "lon": 126.7703992,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천본정형외과의원",
+    "name:en": "Bucheonbonjeonghyeongoegwa Clinic",
+    "name:ko": "부천본정형외과의원",
+    "name:ko-Latn": "Bucheonbonjeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800583,
+  "lat": 37.4949715,
+  "lon": 126.7717214,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "삼성소아과",
+    "name:en": "Samseongsoagwa",
+    "name:ko": "삼성소아과",
+    "name:ko-Latn": "Samseongsoagwa"
+  }
+},
+{
+  "type": "node",
+  "id": 368800595,
+  "lat": 37.4864133,
+  "lon": 126.7843159,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "김영진정형외과의원",
+    "name:en": "Gimyeongjinjeonghyeongoegwa Clinic",
+    "name:ko": "김영진정형외과의원",
+    "name:ko-Latn": "Gimyeongjinjeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800625,
+  "lat": 37.5081065,
+  "lon": 126.7799939,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "온누리정형외과의원",
+    "name:en": "Onnurijeonghyeongoegwa Clinic",
+    "name:ko": "온누리정형외과의원",
+    "name:ko-Latn": "Onnurijeonghyeongoegwauiwon"
+  }
+},
+{
+  "type": "node",
+  "id": 368800680,
+  "lat": 37.4871110,
+  "lon": 126.7579400,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "대호인테리어",
+    "name:en": "Daehointerieo",
+    "name:ko": "대호인테리어",
+    "name:ko-Latn": "Daehointerieo"
+  }
+},
+{
+  "type": "node",
+  "id": 368800700,
+  "lat": 37.5026550,
+  "lon": 126.7874190,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "예손병원",
+    "name:en": "yeson hospital",
+    "name:ko": "예손병원"
+  }
+},
+{
+  "type": "node",
+  "id": 368963634,
+  "lat": 37.5276180,
+  "lon": 126.8044510,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "본 병원",
+    "name:en": "Gunsan Fish Restaurant",
+    "name:ko": "군산횟집",
+    "name:ko-Latn": "Gunsanhoetjip"
+  }
+},
+{
+  "type": "node",
+  "id": 4683553470,
+  "lat": 37.4770751,
+  "lon": 126.8019600,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4683559788,
+  "lat": 37.4770709,
+  "lon": 126.8019975,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4683577324,
+  "lat": 37.4770453,
+  "lon": 126.8019626,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital"
+  }
+},
+{
+  "type": "node",
+  "id": 4694545374,
+  "lat": 37.5105656,
+  "lon": 126.7655519,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "샘터약국"
+  }
+},
+{
+  "type": "node",
+  "id": 4793751964,
+  "lat": 37.4942549,
+  "lon": 126.7809600,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천원미보건소"
+  }
+},
+{
+  "type": "node",
+  "id": 4819990953,
+  "lat": 37.5106275,
+  "lon": 126.7693633,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "맑은내과"
+  }
+},
+{
+  "type": "node",
+  "id": 4891082021,
+  "lat": 37.5049347,
+  "lon": 126.7537715,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "인본병원",
+    "name:en": "Inbon clinic",
+    "name:ru": "клиника Inbon"
+  }
+},
+{
+  "type": "node",
+  "id": 5325335772,
+  "lat": 37.4994075,
+  "lon": 126.7864906,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "부천한병원 (Bucheonhan Hospital)",
+    "name:en": "Bucheonhan Hospital",
+    "name:ko": "부천한병원",
+    "name:ko-Latn": "Bucheonhanbyeongwon"
+  }
+},
+{
+  "type": "node",
+  "id": 13619554295,
+  "lat": 37.4913727,
+  "lon": 126.7525532,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "otolaryngology",
+    "name": "부경 이비인후과의원"
+  }
+},
+{
+  "type": "node",
+  "id": 13619554297,
+  "lat": 37.4913046,
+  "lon": 126.7527913,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "otolaryngology",
+    "name": "이안 이비인후과의원"
+  }
+},
+{
+  "type": "way",
+  "id": 40554460,
+  "center": {
+    "lat": 37.4874565,
+    "lon": 126.7923939
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "가톨릭대학교 부천성모병원",
+    "name:en": "The Catholic University of Korea, Bucheon ST. Mary’s Hospital.",
+    "name:ja": "カトリック大学校 富川聖母病院",
+    "name:ko": "가톨릭대학교 부천성모병원",
+    "wikidata": "Q16095310"
+  }
+},
+{
+  "type": "way",
+  "id": 266512478,
+  "center": {
+    "lat": 37.4809779,
+    "lon": 126.7912690
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:housenumber": "28",
+    "addr:province": "경기도",
+    "addr:street": "호현로 489번길",
+    "addr:subdistrict": "소사본동",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "세종병원 (Sejongh Hospital)",
+    "name:en": "Sejongh Hospital",
+    "name:ko": "세종병원",
+    "phone": "+82 1599 6677",
+    "website": "https://www.sejongh.co.kr/home/index.php",
+    "wheelchair": "yes",
+    "wikidata": "Q30280500"
+  }
+},
+{
+  "type": "way",
+  "id": 311176231,
+  "center": {
+    "lat": 37.4774364,
+    "lon": 126.7688829
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:housenumber": "43-17",
+    "addr:province": "경기도",
+    "addr:street": "마니로24번길",
+    "addr:subdistrict": "송내동",
+    "amenity": "hospital",
+    "building": "yes",
+    "healthcare": "hospital",
+    "name": "가은병원 (Gaeun Hospital)"
+  }
+},
+{
+  "type": "way",
+  "id": 468658111,
+  "center": {
+    "lat": 37.4983475,
+    "lon": 126.7627362
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "순천향대학교 부천병원"
+  }
+},
+{
+  "type": "way",
+  "id": 486823921,
+  "center": {
+    "lat": 37.4923989,
+    "lon": 126.7841672
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "대성병원 구관"
+  }
+},
+{
+  "type": "way",
+  "id": 486823923,
+  "center": {
+    "lat": 37.4921097,
+    "lon": 126.7838661
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "대성병원 신관"
+  }
+},
+{
+  "type": "way",
+  "id": 490938573,
+  "center": {
+    "lat": 37.5123613,
+    "lon": 126.7694467
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "다니엘종합병원"
+  }
+},
+{
+  "type": "way",
+  "id": 1520601944,
+  "center": {
+    "lat": 37.4763113,
+    "lon": 126.7536918
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "부평구",
+    "addr:housenumber": "446",
+    "addr:postcode": "21417",
+    "addr:street": "무네미로",
+    "addr:subdistrict": "구산동",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "community",
+    "name": "근로복지공단 인천병원",
+    "operator": "근로복지공단",
+    "operator:type": "public"
+  }
+}
+
+  ]
+}

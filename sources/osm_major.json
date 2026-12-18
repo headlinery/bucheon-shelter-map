@@ -1,0 +1,2206 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-07-24T11:04:51Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 368650521,
+  "lat": 37.4797480,
+  "lon": 126.7899930,
+  "tags": {
+    "amenity": "university",
+    "name": "서울신학대학교",
+    "name:en": "Seoul Sinhak University",
+    "name:ko": "서울신학대학교",
+    "name:ko-Latn": "Seoulsinhakdaehakgyo",
+    "wikidata": "Q11250404"
+  }
+},
+{
+  "type": "node",
+  "id": 368651840,
+  "lat": 37.4824230,
+  "lon": 126.7663768,
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "한국방송통신대학교",
+    "name:en": "Korea Open University",
+    "name:ko": "한국방송통신대학교",
+    "name:ko-Latn": "Hangukbangsongtongsindaehakgyo"
+  }
+},
+{
+  "type": "node",
+  "id": 368898979,
+  "lat": 37.5586470,
+  "lon": 126.8100910,
+  "tags": {
+    "amenity": "townhall",
+    "name": "공항동 주민센터",
+    "name:en": "Gonghang-dong Community Service Center",
+    "name:ja": "空港洞住民センター",
+    "name:ko": "공항동 주민센터",
+    "name:ko-Latn": "Gonghangdong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899112,
+  "lat": 37.5319250,
+  "lon": 126.8544070,
+  "tags": {
+    "amenity": "townhall",
+    "name": "화곡2동 주민센터",
+    "name:en": "Hwagok 2 Dong Community Service Center",
+    "name:ko": "화곡2동 주민센터",
+    "name:ko-Latn": "Hwagok 2 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899120,
+  "lat": 37.5518420,
+  "lon": 126.8499720,
+  "tags": {
+    "amenity": "townhall",
+    "name": "화곡6동 주민센터",
+    "name:en": "Hwagok 6 Dong Community Service Center",
+    "name:ko": "화곡6동 주민센터",
+    "name:ko-Latn": "Hwagok 6 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899126,
+  "lat": 37.5326680,
+  "lon": 126.8483200,
+  "tags": {
+    "amenity": "townhall",
+    "name": "화곡8동 주민센터",
+    "name:en": "Hwagok 8 Dong Community Service Center",
+    "name:ko": "화곡8동 주민센터",
+    "name:ko-Latn": "Hwagok 8 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899354,
+  "lat": 37.5249074,
+  "lon": 126.8443676,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월2동 주민센터",
+    "name:en": "Sinwol 2 Dong Community Service Center",
+    "name:ko": "신월2동 주민센터",
+    "name:ko-Latn": "Sinwol 2 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899376,
+  "lat": 37.5146087,
+  "lon": 126.8408601,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월6동 주민센터",
+    "name:en": "Sinwol 6 Dong Community Service Center",
+    "name:ko": "신월6동 주민센터",
+    "name:ko-Latn": "Sinwol 6 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899559,
+  "lat": 37.5066320,
+  "lon": 126.8583340,
+  "tags": {
+    "amenity": "townhall",
+    "name": "고척2동 주민센터",
+    "name:en": "Gocheok 2 Dong Community Service Center",
+    "name:ko": "고척2동 주민센터",
+    "name:ko-Latn": "Gocheok 2 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899578,
+  "lat": 37.4888135,
+  "lon": 126.8395451,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "오류동",
+    "amenity": "townhall",
+    "name": "오류2동 주민센터",
+    "name:en": "Oryu 2 Dong Community Service Center",
+    "name:ko": "오류2동 주민센터",
+    "name:ko-Latn": "Oryu 2 Dong Juminsenteo",
+    "name:zh": "梧柳2洞居委会"
+  }
+},
+{
+  "type": "node",
+  "id": 368899768,
+  "lat": 37.5246802,
+  "lon": 126.8399484,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월4동주민센터",
+    "name:en": "Sinwol 4 Dong Community Service Center",
+    "name:ko": "신월4동주민센터",
+    "name:ko-Latn": "Sinwol 4 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899799,
+  "lat": 37.5144003,
+  "lon": 126.8595374,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신정7동주민센터",
+    "name:en": "Sinjeong 7 Dong Community Service Center",
+    "name:ja": "新亭7洞住民センター",
+    "name:ko": "신정7동주민센터",
+    "name:ko-Latn": "Sinjeong 7 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899831,
+  "lat": 37.5002157,
+  "lon": 126.8511319,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "개봉동",
+    "amenity": "townhall",
+    "name": "개봉1동주민센터",
+    "name:en": "Gaebong 1 Dong Community Service Center",
+    "name:ko": "개봉1동주민센터",
+    "name:ko-Latn": "Gaebong 1 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899851,
+  "lat": 37.4859970,
+  "lon": 126.8537290,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "개봉동",
+    "amenity": "townhall",
+    "name": "개봉3동주민센터",
+    "name:en": "Gaebong 3 Dong Community Service Center",
+    "name:ko": "개봉3동주민센터",
+    "name:ko-Latn": "Gaebong 3 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368899984,
+  "lat": 37.4976264,
+  "lon": 126.8444387,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "오류동",
+    "amenity": "townhall",
+    "name": "오류1동주민센터",
+    "name:en": "Oryu 1 Dong Community Service Center",
+    "name:ko": "오류1동주민센터",
+    "name:ko-Latn": "Oryu 1 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900122,
+  "lat": 37.5338331,
+  "lon": 126.8291230,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월3동주민센터",
+    "name:en": "Sinwol 3 Dong Community Service Center",
+    "name:ko": "신월3동주민센터",
+    "name:ko-Latn": "Sinwol 3 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900128,
+  "lat": 37.5328108,
+  "lon": 126.8315102,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월1동주민센터",
+    "name:en": "Sinwol 1-dong Community Service Center",
+    "name:ko": "신월1동주민센터",
+    "name:ko-Latn": "Sinwolildongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900129,
+  "lat": 37.5385862,
+  "lon": 126.8271885,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월5동주민센터",
+    "name:en": "Sinwol 5 Dong Community Service Center",
+    "name:ko": "신월5동주민센터",
+    "name:ko-Latn": "Sinwol 5 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900137,
+  "lat": 37.5185690,
+  "lon": 126.8542830,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신정1동주민센터",
+    "name:en": "Sinjeong 1 Dong Community Service Center",
+    "name:ko": "신정1동주민센터",
+    "name:ko-Latn": "Sinjeong 1 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900145,
+  "lat": 37.5234320,
+  "lon": 126.8585990,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신정4동주민센터",
+    "name:en": "Sinjeong 4 Dong Community Service Center",
+    "name:ko": "신정4동주민센터",
+    "name:ko-Latn": "Sinjeong 4 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900149,
+  "lat": 37.5217179,
+  "lon": 126.8348841,
+  "tags": {
+    "amenity": "townhall",
+    "name": "신월7동주민센터",
+    "name:en": "Sinwol 7 Dong Community Service Center",
+    "name:ko": "신월7동주민센터",
+    "name:ko-Latn": "Sinwol 7 Dongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900440,
+  "lat": 37.5558470,
+  "lon": 126.8588300,
+  "tags": {
+    "amenity": "townhall",
+    "name": "등촌1동 주민센터",
+    "name:en": "Deungchon 1 Dong Community Service Center",
+    "name:ko": "등촌1동 주민센터",
+    "name:ko-Latn": "Deungchon 1 Dong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368900904,
+  "lat": 37.4619499,
+  "lon": 126.7230575,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "남동구",
+    "addr:housenumber": "11",
+    "addr:postcode": "21518",
+    "addr:street": "서판로",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "만수3동 행정복지센터",
+    "name:en": "Mansu 3 Dong Community Service Center",
+    "name:ko": "만수3동 행정복지센터",
+    "name:ko-Latn": "Mansu 3 Dongjuminsenteo",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368900911,
+  "lat": 37.5329274,
+  "lon": 126.7239082,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "23",
+    "addr:postcode": "21110",
+    "addr:street": "봉오대로677번길",
+    "addr:subdistrict": "작전동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "작전2동 행정복지센터",
+    "name:en": "Jakjeon 2-dong Community Service Center",
+    "name:ko": "작전2동 행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368900917,
+  "lat": 37.4594565,
+  "lon": 126.7356468,
+  "tags": {
+    "addr:housenumber": "39",
+    "addr:postcode": "21526",
+    "addr:street": "만수로50번길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "만수4동 행정복지센터",
+    "name:en": "Mansu 4 Dong Community Service Center",
+    "name:ko": "만수4동 행정복지센터",
+    "name:ko-Latn": "Mansu 4 Dongjuminsenteo",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368900937,
+  "lat": 37.5043259,
+  "lon": 126.7347304,
+  "tags": {
+    "addr:housenumber": "117",
+    "addr:postcode": "21351",
+    "addr:street": "길주남로",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "부개3동 행정복지센터",
+    "name:en": "Bugae 3 Dong Community Service Center",
+    "name:ko": "부개3동 행정복지센터",
+    "name:ko-Latn": "Bugae 3 Dong Juminsenteo",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368900955,
+  "lat": 37.4845280,
+  "lon": 126.7469646,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "부평구",
+    "addr:housenumber": "6",
+    "addr:postcode": "21418",
+    "addr:street": "경인로1148번길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "일신동 행정복지센터",
+    "name:en": "Ilsindong Community Service Center",
+    "name:ko": "일신동 행정복지센터",
+    "name:ko-Latn": "Ilsindong Juminsenteo",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368901514,
+  "lat": 37.5163000,
+  "lon": 126.7858520,
+  "tags": {
+    "amenity": "townhall",
+    "name": "도당주민지원센터",
+    "name:en": "Dodang Community Service Center",
+    "name:ko": "도당주민지원센터",
+    "name:ko-Latn": "Dodangdongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368901515,
+  "lat": 37.4807282,
+  "lon": 126.7800671,
+  "tags": {
+    "amenity": "townhall",
+    "name": "심곡본동주민센터",
+    "name:en": "Simgokbondong Community Service Center",
+    "name:ko": "심곡본동주민센터",
+    "name:ko-Latn": "Simgokbondongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368901521,
+  "lat": 37.5270356,
+  "lon": 126.8248097,
+  "tags": {
+    "amenity": "townhall",
+    "name": "고강본동주민센터",
+    "name:en": "Gogangbondong Community Service Center",
+    "name:ko": "고강본동주민센터",
+    "name:ko-Latn": "Gogangbondongjuminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 368901539,
+  "lat": 37.4787657,
+  "lon": 126.8475083,
+  "tags": {
+    "addr:city": "광명시",
+    "addr:housenumber": "20",
+    "addr:postcode": "14284",
+    "addr:province": "경기도",
+    "addr:street": "너부대로35번길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "광명5동 행정복지센터",
+    "name:en": "Gwangmyeong 5 Dong Community Service Center",
+    "name:ko": "광명5동 행정복지센터",
+    "name:ko-Latn": "Gwangmyeong 5 Dong Juminsenteo",
+    "office": "government",
+    "website": "http://www.gm.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368901555,
+  "lat": 37.4833637,
+  "lon": 126.8559480,
+  "tags": {
+    "addr:city": "광명시",
+    "addr:housenumber": "947",
+    "addr:postcode": "14201",
+    "addr:province": "경기도",
+    "addr:street": "광명로",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "광명2동 행정복지센터",
+    "name:en": "Gwangmyeong 2 Dong Community Service Center",
+    "name:ko": "광명2동 행정복지센터",
+    "name:ko-Latn": "Gwangmyeong 2 Dong Juminsenteo",
+    "office": "government",
+    "website": "http://www.gm.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 368901561,
+  "lat": 37.4802028,
+  "lon": 126.8569655,
+  "tags": {
+    "addr:city": "광명시",
+    "addr:housenumber": "18-20",
+    "addr:postcode": "14221",
+    "addr:province": "경기도",
+    "addr:street": "광명로928번길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "광명3동 행정복지센터",
+    "name:en": "Gwangmyeong 3 Dong Community Service Center",
+    "name:ko": "광명3동 행정복지센터",
+    "name:ko-Latn": "Gwangmyeong 3 Dong Juminsenteo",
+    "office": "government",
+    "website": "http://www.gm.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 1968205546,
+  "lat": 37.5509788,
+  "lon": 126.8495652,
+  "tags": {
+    "amenity": "townhall",
+    "name": "강서구청",
+    "name:en": "Gangseo-gu Office",
+    "name:ja": "江西区庁",
+    "name:ko": "강서구청"
+  }
+},
+{
+  "type": "node",
+  "id": 1969457984,
+  "lat": 37.4473696,
+  "lon": 126.7314225,
+  "tags": {
+    "amenity": "townhall",
+    "name": "남동구청",
+    "name:en": "Namdong-gu Office",
+    "name:ja": "南洞区庁",
+    "name:ko": "남동구청",
+    "office": "government",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3164208837,
+  "lat": 37.5396171,
+  "lon": 126.7213599,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "24",
+    "addr:postcode": "21054",
+    "addr:street": "향교로",
+    "addr:subdistrict": "계산동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "계산1동 행정복지센터",
+    "name:en": "Gyesan 1-dong Community Service Center",
+    "name:ko": "계산1동 행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 3164208838,
+  "lat": 37.5442230,
+  "lon": 126.7282029,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "569",
+    "addr:postcode": "21040",
+    "addr:street": "주부토로",
+    "addr:subdistrict": "계산동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "계산2동 행정복지센터",
+    "name:en": "Gyesan 2-dong Community Service Center",
+    "name:ko": "계산2동 행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 3164208839,
+  "lat": 37.5367398,
+  "lon": 126.7289904,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "4",
+    "addr:postcode": "21083",
+    "addr:street": "계산로154번길",
+    "addr:subdistrict": "계산동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "계산3동 행정복지센터",
+    "name:en": "Gyesan 3-dong Community Service Center",
+    "name:ko": "계산3동 행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 3186775406,
+  "lat": 37.5346028,
+  "lon": 126.7417375,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "12-8",
+    "addr:postcode": "21071",
+    "addr:street": "용종로",
+    "addr:subdistrict": "계산동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "계산4동 행정복지센터",
+    "name:en": "Gyesan 4-dong Community Service Center",
+    "name:ko": "계산4동 행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 3186775410,
+  "lat": 37.5280334,
+  "lon": 126.7364410,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "361",
+    "addr:postcode": "21125",
+    "addr:street": "효서로",
+    "addr:subdistrict": "작전동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "작전서운동 행정복지센터",
+    "name:en": "Jakjeonseoun-dong Community Service Center",
+    "name:ko": "작전서운동 행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 4636777071,
+  "lat": 37.4920218,
+  "lon": 126.7229707,
+  "tags": {
+    "name": "부평모두몰 19번 출구",
+    "name:en": "Bupyeong Modoo Mall Exit 19",
+    "ref": "19",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4636777117,
+  "lat": 37.4922726,
+  "lon": 126.7229270,
+  "tags": {
+    "name": "부평모두몰 25번 출입구",
+    "name:en": "Bupyeong Modoo Mall Exit 25",
+    "public_transport": "entrance",
+    "ref": "25",
+    "shop": "mall",
+    "subway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 4636778093,
+  "lat": 37.4917821,
+  "lon": 126.7229345,
+  "tags": {
+    "name": "부평모두몰 18번 출구",
+    "name:en": "Bupyeong Modoo Mall Exit 18",
+    "shop": "mall"
+  }
+},
+{
+  "type": "node",
+  "id": 4636907232,
+  "lat": 37.5588691,
+  "lon": 126.8479410,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "96",
+    "addr:postcode": "07588",
+    "addr:street": "화곡로63길",
+    "addr:subdistrict": "등촌동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "등촌3동 주민센터",
+    "name:ko": "등촌3동 주민센터",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 4644202961,
+  "lat": 37.4780213,
+  "lon": 126.8039624,
+  "tags": {
+    "amenity": "townhall"
+  }
+},
+{
+  "type": "node",
+  "id": 4656631445,
+  "lat": 37.4826498,
+  "lon": 126.7692806,
+  "tags": {
+    "amenity": "townhall",
+    "name": "송내2동주민센터"
+  }
+},
+{
+  "type": "node",
+  "id": 4881555122,
+  "lat": 37.4926662,
+  "lon": 126.7666031,
+  "tags": {
+    "branch": "익스플러스",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "node",
+  "id": 5529039325,
+  "lat": 37.5482372,
+  "lon": 126.8418346,
+  "tags": {
+    "amenity": "townhall",
+    "name": "우장산동 주민센터",
+    "name:en": "Ujangsan-dong Community Service Center",
+    "name:ko": "우장산동 주민센터",
+    "name:ko-Latn": "Ujangsandong Juminsenteo"
+  }
+},
+{
+  "type": "node",
+  "id": 6002191495,
+  "lat": 37.4948261,
+  "lon": 126.7371440,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "부평구",
+    "addr:housenumber": "104",
+    "addr:postcode": "21398",
+    "addr:street": "동수천로",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "부개2동 행정복지센터",
+    "name:en": "Bugae 2 Dong Community Service Center",
+    "name:ko": "부개2동 행정복지센터",
+    "name:ko-Latn": "Bugae 2 Dong Juminsenteo",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7720622036,
+  "lat": 37.4792653,
+  "lon": 126.7542891,
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "학생회관"
+  }
+},
+{
+  "type": "node",
+  "id": 7720622037,
+  "lat": 37.4784256,
+  "lon": 126.7558251,
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "대학본부"
+  }
+},
+{
+  "type": "node",
+  "id": 7808176105,
+  "lat": 37.4938894,
+  "lon": 126.8315016,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:housenumber": "32",
+    "addr:postcode": "08256",
+    "addr:street": "오리로15길",
+    "addr:subdistrict": "궁동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "수궁동 주민센터",
+    "name:ko": "수궁동 주민센터",
+    "name:zh": "水宫洞居委会",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 7808597946,
+  "lat": 37.5304841,
+  "lon": 126.8415804,
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "79",
+    "addr:postcode": "07772",
+    "addr:street": "곰달래로",
+    "addr:subdistrict": "화곡동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "화곡1동 주민센터",
+    "name:ko": "화곡1동 주민센터",
+    "office": "government"
+  }
+},
+{
+  "type": "node",
+  "id": 7819627758,
+  "lat": 37.4487221,
+  "lon": 126.7850120,
+  "tags": {
+    "addr:city": "시흥시",
+    "addr:housenumber": "11",
+    "addr:postcode": "14902",
+    "addr:province": "경기도",
+    "addr:street": "소래산길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "대야동 행정복지센터",
+    "name:ko": "대야동 행정복지센터",
+    "name:zh": "大野洞行政福利中心",
+    "office": "government",
+    "website": "https://www.siheung.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7874931345,
+  "lat": 37.4848427,
+  "lon": 126.7370162,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "부평구",
+    "addr:housenumber": "11",
+    "addr:postcode": "21421",
+    "addr:street": "동수로162번길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "부개1동 행정복지센터",
+    "name:ko": "부개1동 행정복지센터",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7874931346,
+  "lat": 37.4850713,
+  "lon": 126.7265955,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "70",
+    "addr:postcode": "21424",
+    "addr:street": "동수로",
+    "addr:subdistrict": "부평동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "부평6동 행정복지센터",
+    "name:ko": "부평6동 행정복지센터",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7874931347,
+  "lat": 37.5008071,
+  "lon": 126.7249425,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "65",
+    "addr:postcode": "21359",
+    "addr:street": "주부토로",
+    "addr:subdistrict": "부평동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "부평4동 행정복지센터",
+    "name:ko": "부평4동 행정복지센터",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7874931351,
+  "lat": 37.4437531,
+  "lon": 126.7376550,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "남동구",
+    "addr:housenumber": "47",
+    "addr:postcode": "21594",
+    "addr:street": "장승남로",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "만수6동 행정복지센터",
+    "name:ko": "만수6동 행정복지센터",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7874931352,
+  "lat": 37.4487198,
+  "lon": 126.7319761,
+  "tags": {
+    "addr:housenumber": "851",
+    "addr:postcode": "21540",
+    "addr:street": "인주대로",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "만수1동 행정복지센터",
+    "name:ko": "만수1동 행정복지센터",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 7874931355,
+  "lat": 37.4496374,
+  "lon": 126.7240740,
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "남동구",
+    "addr:housenumber": "7",
+    "addr:postcode": "21536",
+    "addr:street": "구월말로",
+    "addr:subdistrict": "구월동",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "구월4동 행정복지센터",
+    "name:ko": "구월4동 행정복지센터",
+    "name:zh": "国月4洞行政福利中心",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "node",
+  "id": 10598879947,
+  "lat": 37.5342903,
+  "lon": 126.8477427,
+  "tags": {
+    "name": "휴대폰할인매장",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 95322213,
+  "center": {
+    "lat": 37.5395074,
+    "lon": 126.7362098
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:subdistrict": "계산동",
+    "branch": "계산점",
+    "branch:en": "Homeplus Gyesan Store",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "retail",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス 桂山店",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 183847196,
+  "center": {
+    "lat": 37.4874640,
+    "lon": 126.8256860
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "항동",
+    "alt_name:ko": "성공회대",
+    "amenity": "university",
+    "name": "성공회대학교",
+    "name:ja": "聖公会大学校",
+    "name:ko": "성공회대학교",
+    "name:zh": "圣公会大学",
+    "wikidata": "Q482716"
+  }
+},
+{
+  "type": "way",
+  "id": 222588514,
+  "center": {
+    "lat": 37.5043055,
+    "lon": 126.7620643
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:housenumber": "180",
+    "addr:province": "경기도",
+    "addr:street": "길주로",
+    "addr:subdistrict": "중동",
+    "branch": "중동점",
+    "brand": "현대백화점",
+    "brand:en": "Hyundai Department Store",
+    "brand:ko": "현대백화점",
+    "brand:wikidata": "Q624388",
+    "building": "commercial",
+    "building:levels": "10",
+    "height": "59",
+    "name": "현대",
+    "name:en": "Hyundai",
+    "name:ko": "현대",
+    "operator": "현대백화점그룹",
+    "operator:en": "Hyundai Department Store Group",
+    "operator:ko": "현대백화점그룹",
+    "operator:wikidata": "Q5962584",
+    "shop": "department_store",
+    "start_date": "2003"
+  }
+},
+{
+  "type": "way",
+  "id": 222590816,
+  "center": {
+    "lat": 37.5043045,
+    "lon": 126.7550695
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:city:en": "Bucheon",
+    "addr:district": "원미구",
+    "addr:housenumber": "118",
+    "addr:postcode": "14545",
+    "addr:province": "경기도",
+    "addr:street": "길주로",
+    "addr:subdistrict": "상동",
+    "branch": "부천상동점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "commercial",
+    "building:levels": "6",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 225141963,
+  "center": {
+    "lat": 37.5437895,
+    "lon": 126.7370427
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "계양구",
+    "addr:housenumber": "853",
+    "addr:postcode": "21034",
+    "addr:street": "장제로",
+    "addr:subdistrict": "임학동",
+    "amenity": "townhall",
+    "building": "public",
+    "name": "계양2동 행정복지센터",
+    "name:en": "Gyeyang 2-dong Community Center",
+    "name:ko": "계양2동 행정복지센터",
+    "opening_hours": "Mo-Fr 09:00-18:00; PH,Sa,Su off"
+  }
+},
+{
+  "type": "way",
+  "id": 228046923,
+  "center": {
+    "lat": 37.5485972,
+    "lon": 126.7227469
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:subdistrict": "계산동",
+    "amenity": "university",
+    "name": "경인여자대학교",
+    "name:en": "Kyung-in Women's University",
+    "name:ja": "京仁女子大学校",
+    "name:ko": "경인여자대학교",
+    "short_name:ko": "경인여대"
+  }
+},
+{
+  "type": "way",
+  "id": 228251351,
+  "center": {
+    "lat": 37.5261641,
+    "lon": 126.7213804
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:subdistrict": "작전동",
+    "branch": "작전점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 228940008,
+  "center": {
+    "lat": 37.5222001,
+    "lon": 126.7435572
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "447",
+    "addr:postcode": "21319",
+    "addr:street": "부평북로",
+    "addr:subdistrict": "삼산동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "삼산1동 행정복지센터",
+    "name:ko": "삼산1동 행정복지센터",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 241449401,
+  "center": {
+    "lat": 37.5483351,
+    "lon": 126.8545364
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "강서대학교",
+    "name:en": "Gangseo University",
+    "name:ja": "江西大学校",
+    "name:ko": "강서대학교",
+    "name:ko-Latn": "Gangseodaehakgyo",
+    "old_name": "KC대학교",
+    "old_name:en": "KC University",
+    "old_name:ja": "KC大学校",
+    "old_name:ko": "KC대학교",
+    "old_name:ko-Latn": "Kaeishidaehakgyo",
+    "wikidata": "Q20944511"
+  }
+},
+{
+  "type": "way",
+  "id": 244913410,
+  "center": {
+    "lat": 37.5259394,
+    "lon": 126.8055274
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "오정구",
+    "addr:housenumber": "43",
+    "addr:province": "경기도",
+    "addr:street": "원종로51번길",
+    "addr:subdistrict": "원종동",
+    "amenity": "townhall",
+    "building": "government",
+    "government": "public_service",
+    "name": "원종1동행정복지센터",
+    "name:en": "Wonjong 1 Administrative Welfare Center",
+    "name:ko": "원종1동행정복지센터",
+    "name:ko-Latn": "Wonjong 1 Hangjeongbokjisenteo"
+  }
+},
+{
+  "type": "way",
+  "id": 244913411,
+  "center": {
+    "lat": 37.5251762,
+    "lon": 126.7991255
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "오정구",
+    "addr:housenumber": "129",
+    "addr:province": "경기도",
+    "addr:street": "성오로",
+    "addr:subdistrict": "원종동",
+    "amenity": "townhall",
+    "building": "government",
+    "government": "public_service",
+    "name": "원종2동행정복지센터",
+    "name:en": "Wonjong 2 Administrative Welfare Center",
+    "name:ko": "원종2동행정복지센터",
+    "name:ko-Latn": "Wonjong 2 Hangjeongbokjisenteo"
+  }
+},
+{
+  "type": "way",
+  "id": 249854000,
+  "center": {
+    "lat": 37.4965075,
+    "lon": 126.8515291
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:housenumber": "290-42",
+    "addr:postcode": "08274",
+    "addr:street": "경인로",
+    "addr:subdistrict": "개봉동",
+    "amenity": "university",
+    "name": "서울한영대학교",
+    "name:en": "Seoul Hanyoung University",
+    "name:ko": "서울한영대학교"
+  }
+},
+{
+  "type": "way",
+  "id": 252990477,
+  "center": {
+    "lat": 37.4871171,
+    "lon": 126.8210976
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "유한대학교",
+    "name:en": "Yuhan University",
+    "name:ja": "ユハン大学",
+    "name:ko": "유한대학교"
+  }
+},
+{
+  "type": "way",
+  "id": 273930625,
+  "center": {
+    "lat": 37.5035459,
+    "lon": 126.7660447
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:housenumber": "210",
+    "addr:postcode": "14547",
+    "addr:province": "경기도",
+    "addr:street": "길주로",
+    "addr:subdistrict": "중동",
+    "amenity": "townhall",
+    "building": "public",
+    "name": "부천시청",
+    "name:en": "Bucheon City Hall",
+    "name:ja": "富川市庁",
+    "name:ko": "부천시청",
+    "opening_hours": "Mo-Fr 09:00-18:00; Sa,Su,PH off"
+  }
+},
+{
+  "type": "way",
+  "id": 312789419,
+  "center": {
+    "lat": 37.5308105,
+    "lon": 126.7297236
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:housenumber": "727",
+    "addr:postcode": "21085",
+    "addr:street": "봉오대로",
+    "addr:subdistrict": "작전동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "작전1동행정복지센터",
+    "name:en": "Jakjeon 1-dong Community Service Center",
+    "name:ko": "작전1동행정복지센터",
+    "office": "government",
+    "website": "https://www.gyeyang.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 330610006,
+  "center": {
+    "lat": 37.5118302,
+    "lon": 126.7363919
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "137",
+    "addr:postcode": "21327",
+    "addr:street": "굴포로",
+    "addr:subdistrict": "삼산동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "삼산2동 행정복지센터",
+    "name:ko": "삼산2동 행정복지센터",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 457714514,
+  "center": {
+    "lat": 37.4941605,
+    "lon": 126.7201171
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "1",
+    "addr:postcode": "21387",
+    "addr:street": "부평문화로37번길",
+    "addr:subdistrict": "부평동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "부평1동 행정복지센터",
+    "name:en": "Bupyeong 1(il) Dong Community Service Center",
+    "name:ko": "부평1동 행정복지센터",
+    "office": "government",
+    "smoking": "no",
+    "townhall:type": "town",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 468370820,
+  "center": {
+    "lat": 37.4896307,
+    "lon": 126.7788022
+  },
+  "tags": {
+    "amenity": "university",
+    "education": "university",
+    "name": "부천대학교",
+    "name:en": "Bucheon University",
+    "name:ja": "富川大学校",
+    "wikidata": "Q4982688"
+  }
+},
+{
+  "type": "way",
+  "id": 468726458,
+  "center": {
+    "lat": 37.5475828,
+    "lon": 126.8492730
+  },
+  "tags": {
+    "branch": "익스프레스",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 469016730,
+  "center": {
+    "lat": 37.4762236,
+    "lon": 126.7921637
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "소사본동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "소사본동 행정복지센터",
+    "name:ko": "소사본동 행정복지센터",
+    "office": "government",
+    "website": "https://sosa.bucheon.go.kr"
+  }
+},
+{
+  "type": "way",
+  "id": 469046334,
+  "center": {
+    "lat": 37.4908360,
+    "lon": 126.8565560
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:country": "KR",
+    "addr:district": "구로구",
+    "addr:subdistrict": "개봉동",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "개봉2동주민센터",
+    "name:en": "Gaebong 2 Dong Community Service Center",
+    "name:ko": "개봉2동주민센터",
+    "name:ko-Latn": "Gaebong 2 Dongjuminsenteo"
+  }
+},
+{
+  "type": "way",
+  "id": 469341768,
+  "center": {
+    "lat": 37.5599462,
+    "lon": 126.8405804
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "17",
+    "addr:postcode": "07584",
+    "addr:street": "강서로56길",
+    "addr:subdistrict": "등촌동",
+    "building": "yes",
+    "building:levels": "9",
+    "check_date": "2025-01-04",
+    "height": "51",
+    "name": "NC백화점 강서점",
+    "name:en": "NC department store",
+    "name:ja": "NC百貨店 江西店",
+    "shop": "department_store",
+    "start_date": "2011"
+  }
+},
+{
+  "type": "way",
+  "id": 469367329,
+  "center": {
+    "lat": 37.4840727,
+    "lon": 126.7827397
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "심곡본동",
+    "building": "yes",
+    "layer": "1",
+    "name": "이마트",
+    "name:en": "e-Mart",
+    "name:ja": "イーマート",
+    "shop": "mall",
+    "toilets": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 469404761,
+  "center": {
+    "lat": 37.5531213,
+    "lon": 126.8332077
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:postcode": "07633",
+    "amenity": "townhall",
+    "building": "public",
+    "check_date": "2025-03-08",
+    "government": "administrative",
+    "name": "발산1동 주민센터",
+    "name:en": "Balsan 1 Dong Community Service Center",
+    "name:ko": "발산1동 주민센터",
+    "name:ko-Latn": "Balsan 1 Dongjuminsenteo",
+    "office": "government",
+    "phone": "+82 2 2600 7895"
+  }
+},
+{
+  "type": "way",
+  "id": 469670183,
+  "center": {
+    "lat": 37.5175970,
+    "lon": 126.7271470
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "254",
+    "addr:postcode": "21330",
+    "addr:street": "주부토로",
+    "addr:subdistrict": "갈산동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "갈산1동 행정복지센터",
+    "name:ko": "갈산1동 행정복지센터",
+    "office": "government",
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 469670224,
+  "center": {
+    "lat": 37.5107397,
+    "lon": 126.7257227
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "173",
+    "addr:postcode": "21335",
+    "addr:street": "주부토로",
+    "addr:subdistrict": "갈산동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "갈산2동 행정복지센터",
+    "name:ko": "갈산2동 행정복지센터",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 469731696,
+  "center": {
+    "lat": 37.4936199,
+    "lon": 126.7283313
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:housenumber": "17",
+    "addr:postcode": "21396",
+    "addr:street": "부평문화로106번길",
+    "addr:subdistrict": "부평동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "부평5동 행정복지센터",
+    "name:en": "Bupyeong 5 Dong Community Service Center",
+    "name:ko": "부평5동 행정복지센터",
+    "name:ko-Latn": "Bupyeong 5 Dong Juminsenteo",
+    "office": "government",
+    "website": "https://www.icbp.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 469957593,
+  "center": {
+    "lat": 37.5496517,
+    "lon": 126.8423296
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "112",
+    "addr:postcode": "07684",
+    "addr:street": "우장산로10길",
+    "addr:subdistrict": "화곡동",
+    "amenity": "university",
+    "name": "한국폴리텍1대학 서울강서캠퍼스"
+  }
+},
+{
+  "type": "way",
+  "id": 470448800,
+  "center": {
+    "lat": 37.5151546,
+    "lon": 126.8548007
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "양천구",
+    "addr:housenumber": "209",
+    "addr:postcode": "08077",
+    "addr:street": "중앙로",
+    "addr:subdistrict": "신정동",
+    "amenity": "townhall",
+    "building": "yes",
+    "government": "administrative",
+    "name": "신정3동 주민센터",
+    "name:ko": "신정3동 주민센터",
+    "office": "government"
+  }
+},
+{
+  "type": "way",
+  "id": 470875136,
+  "center": {
+    "lat": 37.5440281,
+    "lon": 126.8477103
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "29",
+    "addr:postcode": "07677",
+    "addr:street": "초록마을로5길",
+    "addr:subdistrict": "화곡동",
+    "amenity": "townhall",
+    "building": "yes",
+    "government": "administrative",
+    "name": "화곡본동 주민센터",
+    "name:en": "Hwagokbondong Community Service Center",
+    "name:ko": "화곡본동 주민센터",
+    "name:ko-Latn": "Hwagokbondong Juminsenteo",
+    "office": "government",
+    "website": "http://www.gangseo.seoul.kr/new_portal/dong/index.jsp?dnum=5&dcode=HG0"
+  }
+},
+{
+  "type": "way",
+  "id": 471557324,
+  "center": {
+    "lat": 37.5158176,
+    "lon": 126.8024969
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "오정구",
+    "addr:housenumber": "663",
+    "addr:province": "경기도",
+    "addr:street": "소사로",
+    "addr:subdistrict": "여월동",
+    "building": "yes",
+    "name": "홈플러스 부천여월점",
+    "opening_hours": "10:00-24:00 (단, 매월 2,4번째 일요일 휴점)",
+    "opening_hours:covid19": "10:00-21:00",
+    "phone": "+82 32 680 8000",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 474732386,
+  "center": {
+    "lat": 37.4579267,
+    "lon": 126.7277500
+  },
+  "tags": {
+    "addr:housenumber": "3",
+    "addr:postcode": "21543",
+    "addr:street": "만경로28번길",
+    "amenity": "townhall",
+    "government": "administrative",
+    "name": "만수5동 행정복지센터",
+    "name:ko": "만수5동 행정복지센터",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 475914261,
+  "center": {
+    "lat": 37.5425280,
+    "lon": 126.8384224
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "17",
+    "addr:postcode": "07713",
+    "addr:street": "강서로33가길",
+    "addr:subdistrict": "화곡동",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "화곡3동 주민센터",
+    "name:en": "Hwagok 3dong Community Center",
+    "name:ja": "禾谷3洞 住民センター",
+    "name:zh": "华谷3洞社区服务中心"
+  }
+},
+{
+  "type": "way",
+  "id": 479529352,
+  "center": {
+    "lat": 37.4710619,
+    "lon": 126.8486573
+  },
+  "tags": {
+    "addr:city": "광명시",
+    "addr:housenumber": "6",
+    "addr:postcode": "14295",
+    "addr:province": "경기도",
+    "addr:street": "광명로791번길",
+    "addr:subdistrict": "광명동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "광명6동 행정복지센터",
+    "name:en": "Gwangmyeong 6 Dong Community Service Center",
+    "name:ko": "광명6동 행정복지센터",
+    "name:ko-Latn": "Gwangmyeong 6 Dong Juminsenteo",
+    "office": "government",
+    "website": "http://www.gm.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 488064998,
+  "center": {
+    "lat": 37.5166706,
+    "lon": 126.8035069
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "오정구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "여월동",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "성곡동사무소"
+  }
+},
+{
+  "type": "way",
+  "id": 488831179,
+  "center": {
+    "lat": 37.5132870,
+    "lon": 126.7713332
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "약대동",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "약대동 주민센터"
+  }
+},
+{
+  "type": "way",
+  "id": 490850377,
+  "center": {
+    "lat": 37.5025455,
+    "lon": 126.7753637
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "중동",
+    "branch": "중동점",
+    "brand": "롯데백화점",
+    "brand:en": "Lotte Department Store",
+    "brand:ko": "롯데백화점",
+    "brand:wikidata": "Q489905",
+    "building": "yes",
+    "building:levels": "11",
+    "description": "Lotte Department Store",
+    "height": "55",
+    "name": "롯데백화점",
+    "name:en": "Lotte Department Store",
+    "name:ko": "롯데백화점",
+    "shop": "department_store",
+    "start_date": "1997"
+  }
+},
+{
+  "type": "way",
+  "id": 490850383,
+  "center": {
+    "lat": 37.5040719,
+    "lon": 126.7639640
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:housenumber": "188",
+    "addr:province": "경기도",
+    "addr:street": "석천로",
+    "addr:subdistrict": "중동",
+    "building": "yes",
+    "name": "이마트 중동점",
+    "name:en": "emart Jungdong",
+    "name:ja": "イーマート 中洞店",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 490850393,
+  "center": {
+    "lat": 37.5064052,
+    "lon": 126.7541332
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "상동",
+    "building": "yes",
+    "building:levels": "10",
+    "height": "56",
+    "name": "세이브존 (Save Zone)",
+    "name:en": "Save Zone",
+    "name:ja": "セーブゾーン",
+    "shop": "mall",
+    "start_date": "2003",
+    "website": "bc.savezone.co.kr/BrandCH/Branch/BranchIntro.asp"
+  }
+},
+{
+  "type": "way",
+  "id": 529297877,
+  "center": {
+    "lat": 37.5214005,
+    "lon": 126.7889441
+  },
+  "tags": {
+    "name": "홈마트",
+    "shop": "mall"
+  }
+},
+{
+  "type": "way",
+  "id": 573229295,
+  "center": {
+    "lat": 37.5176289,
+    "lon": 126.7238351
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "부평구",
+    "addr:subdistrict": "갈산동",
+    "amenity": "townhall",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 588443253,
+  "center": {
+    "lat": 37.5585365,
+    "lon": 126.8548717
+  },
+  "tags": {
+    "addr:city": "서울특별시",
+    "addr:district": "강서구",
+    "addr:housenumber": "398",
+    "addr:postcode": "07567",
+    "addr:street": "화곡로",
+    "addr:subdistrict": "등촌동",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "yes",
+    "building:levels": "10",
+    "check_date": "2025-03-08",
+    "height": "49",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ja": "ホームプラス",
+    "name:ko": "홈플러스",
+    "opening_hours": "10:00-24:00; Su[2,4] off",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "shop": "department_store",
+    "start_date": "2005"
+  }
+},
+{
+  "type": "way",
+  "id": 621412078,
+  "center": {
+    "lat": 37.4867818,
+    "lon": 126.8013905
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:housenumber": "43",
+    "addr:postcode": "14662",
+    "addr:street": "지봉로",
+    "amenity": "university",
+    "education": "university",
+    "name": "가톨릭대학교 성심교정",
+    "name:en": "The Catholic University of Korea Songsim Campus",
+    "name:ko": "가톨릭대학교 성심교정"
+  }
+},
+{
+  "type": "way",
+  "id": 621419766,
+  "center": {
+    "lat": 37.4860695,
+    "lon": 126.8066748
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:housenumber": "35",
+    "addr:postcode": "14672",
+    "addr:province": "경기도",
+    "addr:street": "부일로699번길",
+    "addr:subdistrict": "역곡동",
+    "amenity": "townhall",
+    "building": "public",
+    "name": "역곡2동주민센터",
+    "name:en": "Yeokgok 2 Dong Community Service Center"
+  }
+},
+{
+  "type": "way",
+  "id": 621419776,
+  "center": {
+    "lat": 37.4848682,
+    "lon": 126.8143206
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:housenumber": "532",
+    "addr:postcode": "14676",
+    "addr:province": "경기도",
+    "addr:street": "경인로",
+    "addr:subdistrict": "괴안동",
+    "branch": "부천소사점",
+    "brand": "Homeplus",
+    "brand:en": "Homeplus",
+    "brand:ko": "홈플러스",
+    "brand:wikidata": "Q5889167",
+    "building": "retail",
+    "building:levels": "8",
+    "name": "Homeplus",
+    "name:en": "Homeplus",
+    "name:ko": "홈플러스",
+    "phone": "+82 32 610 8000",
+    "shop": "department_store"
+  }
+},
+{
+  "type": "way",
+  "id": 635347431,
+  "center": {
+    "lat": 37.4614440,
+    "lon": 126.8139355
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:housenumber": "1",
+    "addr:postcode": "14789",
+    "addr:province": "경기도",
+    "addr:street": "옥길로",
+    "addr:subdistrict": "옥길동",
+    "branch": "부천점",
+    "building": "mall",
+    "building:levels": "9",
+    "height": "48",
+    "name": "스타필드시티 부천점",
+    "operator": "신세계",
+    "shop": "mall",
+    "start_date": "2019"
+  }
+},
+{
+  "type": "way",
+  "id": 642776936,
+  "center": {
+    "lat": 37.4614351,
+    "lon": 126.7311001
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "남동구",
+    "addr:housenumber": "46",
+    "addr:postcode": "21524",
+    "addr:street": "만수서로",
+    "addr:subdistrict": "만수동",
+    "amenity": "townhall",
+    "building": "public",
+    "government": "administrative",
+    "name": "만수2동 행정복지센터",
+    "name:ko": "만수2동 행정복지센터",
+    "office": "government",
+    "website": "http://www.namdong.go.kr/"
+  }
+},
+{
+  "type": "way",
+  "id": 704883741,
+  "center": {
+    "lat": 37.4825826,
+    "lon": 126.8102245
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "소사구",
+    "addr:housenumber": "53",
+    "addr:province": "경기도",
+    "addr:street": "부광로8번길",
+    "addr:subdistrict": "괴안동",
+    "amenity": "townhall",
+    "building": "yes",
+    "building:levels": "4",
+    "name": "역곡3동 주민센터"
+  }
+},
+{
+  "type": "way",
+  "id": 826963702,
+  "center": {
+    "lat": 37.4766981,
+    "lon": 126.7553983
+  },
+  "tags": {
+    "amenity": "university",
+    "education": "university"
+  }
+},
+{
+  "type": "way",
+  "id": 826963714,
+  "center": {
+    "lat": 37.4787482,
+    "lon": 126.7545750
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:district": "부평구",
+    "addr:housenumber": "56",
+    "addr:street": "무네미로448번길",
+    "amenity": "university",
+    "check_date": "2024-04-04",
+    "education": "university",
+    "name": "한국폴리텍대학 인천캠퍼스",
+    "name:en": "Incheon Campus of Korea Polytechnic"
+  }
+},
+{
+  "type": "way",
+  "id": 886148667,
+  "center": {
+    "lat": 37.4858802,
+    "lon": 126.7946332
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:province": "경기도",
+    "addr:subdistrict": "소사동",
+    "amenity": "townhall",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1104435669,
+  "center": {
+    "lat": 37.4966687,
+    "lon": 126.7870672
+  },
+  "tags": {
+    "addr:city": "부천시",
+    "addr:district": "원미구",
+    "addr:housenumber": "27",
+    "addr:postcode": "14566",
+    "addr:province": "경기도",
+    "addr:street": "부천로136번길",
+    "addr:subdistrict": "원미동",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "원미구청"
+  }
+},
+{
+  "type": "way",
+  "id": 1107880807,
+  "center": {
+    "lat": 37.4645152,
+    "lon": 126.8039131
+  },
+  "tags": {
+    "amenity": "university",
+    "name": "부천대학교 소사캠퍼스"
+  }
+},
+{
+  "type": "way",
+  "id": 1144247848,
+  "center": {
+    "lat": 37.5589078,
+    "lon": 126.8479357
+  },
+  "tags": {
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "등촌3동 주민센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1173684935,
+  "center": {
+    "lat": 37.4693636,
+    "lon": 126.8530867
+  },
+  "tags": {
+    "addr:city": "광명시",
+    "addr:housenumber": "53",
+    "addr:province": "경기도",
+    "addr:street": "도덕로",
+    "amenity": "townhall",
+    "building": "yes",
+    "name": "광명7동행정복지센터"
+  }
+},
+{
+  "type": "way",
+  "id": 1295131907,
+  "center": {
+    "lat": 37.5482148,
+    "lon": 126.7204311
+  },
+  "tags": {
+    "addr:city": "인천광역시",
+    "addr:country": "KR",
+    "addr:district": "계양구",
+    "addr:subdistrict": "계산동",
+    "amenity": "university",
+    "name": "경인여자대학교SG캠퍼스(예정)"
+  }
+}
+
+  ]
+}

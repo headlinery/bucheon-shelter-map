@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>부천시 버스쉘터 광고 지도 | ㈜세종미디어그룹</title>
+<meta name="description" content="㈜세종미디어그룹이 운영하는 부천시 버스쉘터 광고 매체의 위치, 광고 등급, 월 광고료, 규격, 현장 사진을 한눈에 확인하세요.">
+<meta property="og:title" content="부천시 버스쉘터 광고 지도">
+<meta property="og:description" content="㈜세종미디어그룹 · 부천시 버스쉘터 광고 매체 위치·등급·광고료 안내">
+<meta name="theme-color" content="#0047AB">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230047AB'/%3E%3Cpath d='M9 8h14a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V10a2 2 0 0 1 2-2zm0 3v5h14v-5zm2 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm10 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z' fill='white'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <span class="logo" aria-hidden="true"></span>
+    <div>
+      <h1>부천시 버스쉘터 광고 지도</h1>
+      <p class="sub">㈜세종미디어그룹 운영 매체 · <span id="asOf"></span></p>
+    </div>
+  </div>
+  <div class="top-actions">
+    <button id="btnAll" class="btn primary" type="button">전체 정류장 보기</button>
+  </div>
+  <nav class="mobile-tabs" role="tablist">
+    <button role="tab" id="tabMap" class="on" type="button">지도</button>
+    <button role="tab" id="tabList" type="button">목록 <span id="tabCount"></span></button>
+  </nav>
+</header>
+
+<main class="layout">
+  <aside class="panel" id="panel">
+    <div class="filters">
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 4a6 6 0 1 0 3.7 10.7l4.8 4.8 1.4-1.4-4.8-4.8A6 6 0 0 0 10 4zm0 2a4 4 0 1 1 0 8 4 4 0 0 1 0-8z"/></svg>
+        <input id="q" type="search" placeholder="정류소 번호 또는 이름 검색 (예: 11233, 상동역)" autocomplete="off">
+      </label>
+      <div class="row">
+        <select id="selGu" aria-label="구 선택"><option value="">전체 구</option></select>
+        <select id="selDong" aria-label="동 선택"><option value="">전체 동</option></select>
+      </div>
+      <div class="chips" id="gradeChips" aria-label="광고 등급"></div>
+      <div class="count"><b id="cnt">0</b>개 정류장 · 광고면 <b id="cntFaces">0</b>면 <button id="btnReset" class="link" type="button">필터 초기화</button></div>
+    </div>
+    <ol class="list" id="list"></ol>
+    <section class="detail" id="detail" hidden></section>
+  </aside>
+  <section class="mapwrap">
+    <div id="map" aria-label="지도"></div>
+    <div class="legend" id="legend"></div>
+  </section>
+</main>
+
+<div class="lightbox" id="lightbox" hidden>
+  <button class="lb-close" id="lbClose" type="button" aria-label="닫기">×</button>
+  <button class="lb-nav prev" id="lbPrev" type="button" aria-label="이전 사진">‹</button>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
+  <button class="lb-nav next" id="lbNext" type="button" aria-label="다음 사진">›</button>
+  <div class="lb-bar"><span id="lbCap"></span><span class="lb-tools"><button id="lbOut" type="button">－</button><button id="lbIn" type="button">＋</button><button id="lbFit" type="button">원래 크기</button></span></div>
+</div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="app.js"></script>
+</body>
+</html>
