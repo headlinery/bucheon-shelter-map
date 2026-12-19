@@ -217,10 +217,10 @@
       '<dt>② 위치</dt><dd>경기도 부천시 ' + esc(s.gu) + ' ' + esc(s.dong) + '</dd>' +
       '<dt>&nbsp;&nbsp;&nbsp;진행 방향</dt><dd>' + (s.toward ? esc(s.toward) + ' 방면' : UNREG) + '</dd>' +
       '<dt>③ 광고 등급</dt><dd>' + gradeBadge(s.grade) + (s.grade ? '' : ' ' + UNREG) + '</dd>' +
-      '<dt>④ 월 광고료</dt><dd>' + (fee ? '<span class="fee-big">' + fee + '</span><div class="note" style="margin-top:2px">광고면 1면 기준 · VAT 별도 여부는 문의</div>' : UNREG) + '</dd>' +
+      '<dt>④ 월 광고료</dt><dd>' + (fee ? '<span class="fee-big">' + fee + '</span><div class="note" style="margin-top:2px">광고면 1면 기준 · <b>부가세(VAT) 별도</b> · 제작비 별도 없음</div>' : UNREG) + '</dd>' +
       '<dt>경유 노선</dt><dd>' + (s.routes && s.routes.length ? '<div class="routes">' + s.routes.map(function (r) { return '<span>' + esc(r) + '</span>'; }).join('') + '</div>' : (s.routeCount ? s.routeCount + '개 노선' : UNREG)) + '</dd>' +
       '</dl>' +
-      '<div class="sec"><h3>⑤ 규격별 가격 (월)</h3><table class="spec"><thead><tr><th>규격</th><th class="r">면 수</th><th class="r">월 광고료</th></tr></thead><tbody>' + specRows(s) + '</tbody></table></div>' +
+      '<div class="sec"><h3>⑤ 규격별 가격 (월, 부가세 별도)</h3><table class="spec"><thead><tr><th>규격</th><th class="r">면 수</th><th class="r">월 광고료</th></tr></thead><tbody>' + specRows(s) + '</tbody></table></div>' +
       '<div class="sec"><h3>광고면 상세</h3><table class="faces"><thead><tr><th>면</th><th>규격</th><th>출력 사이즈(mm)<br>차도면 / 인도면</th><th class="r">월 광고료</th></tr></thead><tbody>' +
       s.faces.map(function (f) {
         return '<tr><td><b>' + esc(f.code || '-') + '</b></td><td>' + (f.side || UNREG) + '<br>' + (f.lit || UNREG) + '</td><td>' + (esc(f.inner) || (f.side === '단면' ? '<span class="unreg">해당 없음</span>' : UNREG)) + '<br>' + (esc(f.outer) || UNREG) + '</td><td class="r">' + (f.price ? won(f.price) : UNREG) + '</td></tr>';
@@ -228,7 +228,7 @@
       '<div class="sec"><h3>⑥ 현장 사진</h3>' + photos + '</div>' +
       '<div class="sec"><h3>⑦ 로드뷰 · ⑧ 위치</h3><div class="links"><a class="fill" href="' + kakaoRv + '" target="_blank" rel="noopener">카카오 로드뷰</a><a href="' + kakaoMap + '" target="_blank" rel="noopener">카카오맵 위치</a></div>' +
       '<p class="note">좌표: ' + s.lat.toFixed(6) + ', ' + s.lng.toFixed(6) + ' · 진행 방향은 경기버스정보(GBIS) 노선 순서 기준 다음 정류소입니다.</p></div>' +
-      '<p class="note" style="margin-top:22px">광고료·규격은 ' + esc(DATA.meta.asOf) + ' 기준 자료이며 계약 시 달라질 수 있습니다. 정확한 집행 가능 여부는 ㈜세종미디어그룹에 문의해 주세요.</p>' +
+      '<p class="note" style="margin-top:22px">모든 광고료는 부가세(VAT) 별도 금액이며, 제작비는 별도로 받지 않습니다. 광고료·규격은 ' + esc(DATA.meta.asOf) + ' 기준 자료이며 계약 시 달라질 수 있습니다. 정확한 집행 가능 여부는 ㈜세종미디어그룹에 문의해 주세요.</p>' +
       '</div>';
     d.hidden = false; d.scrollTop = 0;
     document.body.classList.add('show-detail');
